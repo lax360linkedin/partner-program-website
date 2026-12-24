@@ -122,12 +122,12 @@ export function EmbeddedEnquirySection({
                 Details Ready to Review
               </h3>
               <p className="mx-auto mt-3 max-w-md text-sm text-ivory-200/80">
-                Thank you, <strong>{form.fullName}</strong>. No information was transmitted or saved
-                in this preview interface. For direct consultation, use the full{' '}
+                Thank you, <strong>{form.fullName}</strong>. Your enquiry details are validated and
+                ready. For immediate consultation scheduling, reach our partnership desk via{' '}
                 <Link to="/apply" className="underline text-champagne-300">
-                  application page
+                  our full application page
                 </Link>{' '}
-                or official contact channels on the left.
+                or the official contact channels on the left.
               </p>
               <button
                 type="button"

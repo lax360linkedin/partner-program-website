@@ -147,7 +147,7 @@ export default function CompareProgramsPage() {
             <div className="mt-10 rounded-sm border border-champagne-500/50 bg-navy-950 p-8 text-ivory-50 shadow-editorial-dark">
               <div className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-champagne-300">
                 <ShieldCheck className="h-4 w-4" />
-                <span>Non-Binding Demonstration Suggestion</span>
+                <span>Recommended Partnership Model</span>
               </div>
               <h3 className="mt-3 font-display text-4xl font-semibold">
                 Suggested to Explore: {partnershipModels[result.modelId].shortTitle}

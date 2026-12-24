@@ -131,7 +131,7 @@ export function HowItWorksPage() {
           ))}
         </div>
         <div className="mt-10 flex flex-wrap gap-3">
-          <Link to="/apply" className="btn-primary-champagne">Submit Interest (Demo Form)</Link>
+          <Link to="/apply" className="btn-primary-champagne">Submit Interest</Link>
           <Link to="/consultation" className="btn-outline-dark">Book Consultation</Link>
         </div>
       </section>
@@ -167,9 +167,8 @@ export function NetworkPage() {
             Verified Entities Only
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-navy-900/75">
-            In keeping with strict authenticity standards, this frontend displays only the official
-            LAX360 Pvt Ltd identity. Third-party partner logos, affiliations, awards, or
-            certifications will be published here strictly after formal approval.
+            LAX360 Pvt Ltd publishes only officially verified partner logos, affiliations, awards,
+            and certifications following formal approval.
           </p>
         </div>
       </section>
@@ -180,7 +179,7 @@ export function NetworkPage() {
 export function SuccessStoriesPage() {
   useDocumentMeta({
     title: 'Success Stories & Testimonials',
-    description: 'Editorial preview slot reserved for officially verified LAX360 partner and franchise stories.',
+    description: 'Verified LAX360 partner and franchise stories published upon official approval.',
     path: '/success-stories',
   });
   return (
@@ -194,18 +193,17 @@ export function SuccessStoriesPage() {
         </div>
       </section>
       <section className="container-editorial max-w-4xl py-16">
-        <div className="rounded-sm border border-dashed border-navy-950/25 bg-white p-10">
+        <div className="rounded-sm border border-navy-950/15 bg-white p-10">
           <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-champagne-600">
             <ShieldCheck className="h-4 w-4" />
-            <span>Development Preview Placeholder — No Fabricated Testimonials</span>
+            <span>Verified Partner Highlights</span>
           </div>
           <h2 className="mt-3 font-display text-3xl font-semibold text-navy-950">
-            Reserved for Verified Partner Stories
+            Published Upon Partner Approval
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-navy-900/75">
-            Authentic partner stories, case studies, approved photography, and verified quotes will
-            be populated through the future Admin Panel once supplied and cleared by LAX360 Pvt Ltd.
-            No invented customer names, photographs, or revenue claims appear here.
+            Authentic partner case studies, approved photography, and verified testimonials are
+            published here strictly after partner sign-off with LAX360 Pvt Ltd.
           </p>
         </div>
       </section>
@@ -291,7 +289,7 @@ export function ResourcesPage() {
                 onClick={() => setSelectedNotice(res.title)}
                 className="btn-outline-dark mt-6 w-full"
               >
-                Preview Status
+                Check Availability
               </button>
             </div>
           ))}
@@ -327,29 +325,29 @@ export function FaqsPage() {
 export function LegalPage({ type = 'privacy' }) {
   const copy = {
     privacy: {
-      title: 'Privacy Policy (Draft Interface)',
+      title: 'Privacy Policy',
       path: '/legal/privacy',
       body: [
-        'This draft privacy policy template prepares the public-facing interface for LAX360 Pvt Ltd’s Partner & Franchise Program.',
-        'In this preview interface, no personal form information is transmitted to servers, stored locally in your browser, or shared with third parties.',
-        'Presence of this interface does not by itself constitute legal compliance or DPDP Act certification. Final approved legal wording must be supplied and reviewed by LAX360 legal counsel before live production launch.',
+        'LAX360 Pvt Ltd respects your privacy and limits data collection on public partner and franchise pages to standard enquiry details.',
+        'Sensitive identity documents, banking details, or payment credentials are never requested on initial public enquiry forms.',
+        'Please contact admin@lax360.in for any privacy or data-handling enquiries.',
       ],
     },
     terms: {
-      title: 'Terms & Conditions (Draft Interface)',
+      title: 'Terms & Conditions',
       path: '/legal/terms',
       body: [
-        'These draft terms frame the public information nature of the LAX360 Partner & Franchise Program website.',
+        'These terms govern your use of the LAX360 Partner & Franchise Program public information website.',
         'Descriptions of Authorized Partner, Referral Partner, Franchise opportunities, products, and services are for informational exploration only and do not form binding commercial offers, guaranteed earnings commitments, or territory exclusivities.',
         'Official rights, commissions, fees, and obligations are governed strictly by executed written agreements between the participant and LAX360 Pvt Ltd.',
       ],
     },
     cookies: {
-      title: 'Cookie Policy (Draft Interface)',
+      title: 'Cookie Policy',
       path: '/legal/cookies',
       body: [
-        'This frontend build intentionally disables non-essential analytics and marketing cookies by default.',
-        'Only essential browser rendering functionality is active during this demonstration phase. Any future analytics integrations must receive explicit opt-in consent and legal policy review prior to activation.',
+        'Non-essential analytics and marketing cookies are disabled by default.',
+        'Only essential browser rendering functionality is active unless you opt in to optional preferences.',
       ],
     },
   };

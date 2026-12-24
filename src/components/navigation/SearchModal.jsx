@@ -131,7 +131,7 @@ export function SearchModal({ open, onClose }) {
 
             <div className="flex items-center justify-between border-t border-navy-950/10 bg-ivory-100/70 px-5 py-2.5 text-[11px] text-navy-900/60">
               <span>Press Esc to close</span>
-              <span>Local demonstration search index</span>
+              <span>LAX360 Partner &amp; Franchise Search</span>
             </div>
           </motion.div>
         </motion.div>

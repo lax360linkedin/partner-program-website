@@ -131,8 +131,8 @@ export function Footer({ onOpenCookies }) {
         {/* Bottom Legal Bar */}
         <div className="mt-14 flex flex-col gap-4 border-t border-ivory-50/10 pt-7 text-xs text-ivory-200/60 md:flex-row md:items-center md:justify-between">
           <p>
-            © {year} {siteConfig.legalName}. All rights reserved. This platform showcases approved
-            concepts and frontend demonstrations; official terms are governed by executed agreements.
+            © {year} {siteConfig.legalName}. All rights reserved. Official partnership,
+            franchise, and commercial terms are governed by executed agreements.
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             {siteConfig.footer.legalLinks.map((l) => (

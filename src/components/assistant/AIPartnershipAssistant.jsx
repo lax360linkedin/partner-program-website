@@ -257,7 +257,7 @@ export function AIPartnershipAssistant() {
             <div className="flex items-center justify-between border-b border-navy-950/10 bg-ivory-100 px-4 py-2 text-[11px]">
               <span className="inline-flex items-center gap-1.5 font-medium text-navy-900/70">
                 <Globe className="h-3.5 w-3.5" aria-hidden="true" />
-                Demo Language:
+                Language:
               </span>
               <div className="flex gap-1">
                 {assistantLanguages.map((l) => (
@@ -383,7 +383,7 @@ export function AIPartnershipAssistant() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   placeholder="Ask about partner models, AI, franchise..."
-                  aria-label="Ask the demonstration assistant"
+                  aria-label="Ask the LAX360 Partnership Assistant"
                   className="min-w-0 flex-1 rounded-sm border border-navy-950/20 bg-ivory-50 px-3 py-2 text-xs text-navy-950 placeholder:text-navy-900/45 focus:border-champagne-500 focus:outline-none"
                 />
                 <button

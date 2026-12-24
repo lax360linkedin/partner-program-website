@@ -50,9 +50,9 @@ export const siteConfig = {
   },
   demoBanner: {
     enabled: false,
-    shortText: 'Preview Notice',
+    shortText: 'Consultation Notice',
     fullText:
-      'Enquiries submitted on this preview interface are validated locally without storing or transmitting personal information. Official commercial terms are confirmed during consultation.',
+      'Official commercial terms, fees, and eligibility are confirmed during your consultation with LAX360 Pvt Ltd.',
   },
   seoDefaults: {
     siteName: 'LAX360 Partner & Franchise Program',

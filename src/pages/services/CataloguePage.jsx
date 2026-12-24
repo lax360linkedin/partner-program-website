@@ -49,8 +49,8 @@ export default function CataloguePage() {
                 Products &amp; Services Catalogue.
               </h1>
               <p className="mt-4 text-sm leading-relaxed text-ivory-200/80 sm:text-base">
-                No fabricated dashboards or mock software screenshots — just transparent business
-                descriptions, target sectors, responsibilities, and applicable partnership models.
+                Transparent business descriptions, target sectors, responsibilities, and applicable
+                partnership models across every LAX360 offering.
               </p>
             </div>
             <Link to="/resources" className="btn-outline-light shrink-0">

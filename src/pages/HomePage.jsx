@@ -616,15 +616,14 @@ export default function HomePage() {
           <div className="rounded-sm border border-dashed border-navy-950/25 bg-ivory-100/70 p-7">
             <div className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-navy-900/65">
               <ShieldCheck className="h-4 w-4 text-champagne-600" />
-              <span>Success Stories &amp; Testimonials · Preview Slot</span>
+              <span>Success Stories &amp; Partner Highlights</span>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-navy-900/75">
-              Verified partner case studies and approved quotes will appear in this editorial
-              module once published by LAX360 Pvt Ltd. No fabricated names, photos, or revenue
-              claims are used.
+              Verified partner case studies and approved quotes are published here upon formal
+              partner sign-off with LAX360 Pvt Ltd.
             </p>
             <Link to="/success-stories" className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-navy-950 hover:text-champagne-600">
-              View Preview Layout <ArrowRight className="h-3.5 w-3.5" />
+              Explore Partner Stories <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
         </div>

@@ -116,10 +116,10 @@ export const assistantResponses = [
   },
   {
     keywords: ['talk', 'human', 'team', 'contact', 'consultation', 'call'],
-    en: 'I can guide you directly to the Consultation Request or Contact & Enquiry interface. Note that direct phone/email transmission is disabled in this frontend demonstration preview until backend integration is connected.',
-    ta: 'நேரடி ஆலோசனைக்கு Consultation அல்லது Contact பக்கத்தைப் பார்வையிடலாம். இது Frontend டெமோ பதிப்பு என்பதால் தகவல்கள் நேரடியாக அனுப்பப்படாது.',
+    en: 'I can guide you directly to our Book Consultation or Contact & Enquiry pages, or you can connect with our partnership team directly via phone, email, or WhatsApp.',
+    ta: 'நேரடி ஆலோசனைக்கு Book Consultation அல்லது Contact பக்கத்தைப் பார்வையிடலாம், அல்லது தொலைபேசி, மின்னஞ்சல், WhatsApp வழியாக எங்கள் குழுவைத் தொடர்பு கொள்ளலாம்.',
     tanglish:
-      'Direct-ah LAX360 team kooda connect panna Book Consultation or Contact page-ku pogalam. Indha preview frontend-only mode-la irukku, so data live-ah send aagathu.',
+      'Direct-ah LAX360 team kooda connect panna Book Consultation or Contact page-ku pogalam, illana phone, email, or WhatsApp moolama contact pannalam.',
     links: [
       { label: 'Book a Consultation', to: '/consultation' },
       { label: 'Contact & Enquiry', to: '/contact' },
@@ -128,10 +128,10 @@ export const assistantResponses = [
 ];
 
 export const assistantFallback = {
-  en: 'Thank you for your question! As this is a predefined frontend demonstration assistant (not connected to a live AI model), I recommend exploring our Partnership Comparison, Products & Services Catalogue, or booking a consultation for tailored guidance.',
-  ta: 'உங்கள் கேள்விக்கு நன்றி! இது முன்வரையறுக்கப்பட்ட Frontend டெமோ உதவியாளர் (நேரடி AI மாதிரி அல்ல). மேலும் விவரங்களுக்கு ஒப்பீடு, சேவைப் பட்டியல் அல்லது ஆலோசனை பக்கத்தைப் பார்வையிடவும்.',
+  en: 'Thank you for your question! I can help you explore our Partnership Comparison, Products & Services, Investment & Earnings calculators, or book a consultation for tailored guidance.',
+  ta: 'உங்கள் கேள்விக்கு நன்றி! பார்ட்னர்ஷிப் ஒப்பீடு, சேவைகள், முதலீடு & வருவாய் கால்குலேட்டர்கள் அல்லது ஆலோசனைப் பக்கத்தை பார்வையிட நான் உதவ முடியும்.',
   tanglish:
-    'Question-ku thanks! Idhu predefined frontend demo assistant (live AI model connect aagala). Detailed guidance-ku Comparison page, Catalogue, illana Book Consultation try pannunga.',
+    'Question-ku thanks! Partnership Comparison, Services, Investment & Earnings calculators, illana Book Consultation paarka naan help panren.',
   links: [
     { label: 'FAQs', to: '/faqs' },
     { label: 'Products & Services', to: '/products-services' },

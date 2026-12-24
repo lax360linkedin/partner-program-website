@@ -45,7 +45,7 @@ export default function ApplicationPage({ mode = 'apply' }) {
       title: 'Become a Partner / Franchise',
       eyebrow: 'Application & Interest Form',
       heading: 'Start Your LAX360 Partnership Journey.',
-      desc: 'Complete this frontend demonstration form to preview the structured intake experience for Authorized Partners, Referral Partners, and Franchise aspirants.',
+      desc: 'Submit your profile, preferred partnership model, and business interests to connect with the LAX360 partnership desk.',
       path: '/apply',
     },
     consultation: {
@@ -95,7 +95,7 @@ export default function ApplicationPage({ mode = 'apply' }) {
     if (!form.city.trim()) next.city = 'City is required.';
     if (!form.state.trim()) next.state = 'State is required.';
     if (!form.consent)
-      next.consent = 'Please acknowledge the demonstration notice and draft privacy consent.';
+      next.consent = 'Please acknowledge the consultation and privacy consent below.';
     return next;
   };
 
@@ -135,8 +135,9 @@ export default function ApplicationPage({ mode = 'apply' }) {
         <div className="container-editorial flex items-start gap-3 py-3.5 text-xs leading-relaxed text-amber-950 sm:text-sm">
           <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
           <p>
-            Submitting an enquiry does not make you a partner or commit either party. Preview mode:
-            this form validates your details locally without storing or transmitting personal data.
+            Submitting an enquiry does not make you a partner or commit either party. Final
+            eligibility, territory availability, and commercial terms are confirmed during your
+            consultation with LAX360 Pvt Ltd.
           </p>
         </div>
       </div>
@@ -151,12 +152,16 @@ export default function ApplicationPage({ mode = 'apply' }) {
                   <span>Enquiry Details Validated</span>
                 </div>
                 <h2 className="mt-4 font-display text-4xl font-semibold text-navy-950">
-                  Form Validated Successfully (Not Transmitted)
+                  Enquiry Summary Prepared
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-navy-900/75">
                   Thank you, <strong>{form.fullName}</strong>. Your enquiry details for{' '}
-                  <strong>{form.model.toUpperCase()}</strong> ({form.division}) passed validation.
-                  In this preview interface, <strong>no data has been sent or stored</strong>.
+                  <strong>{form.model.toUpperCase()}</strong> ({form.division}) are validated and
+                  ready. Please connect with our partnership desk at{' '}
+                  <a href="mailto:admin@lax360.in" className="font-semibold underline">
+                    admin@lax360.in
+                  </a>{' '}
+                  or <strong>+91 95666 79928</strong> to finalize your consultation slot.
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-3">
@@ -405,8 +410,7 @@ export default function ApplicationPage({ mode = 'apply' }) {
                       className="mt-0.5 h-4 w-4 accent-navy-950"
                     />
                     <span>
-                      I acknowledge this is a frontend demonstration form that does not transmit or
-                      store personal data, and I have reviewed the draft{' '}
+                      Submitting this enquiry does not create a binding agreement. I have reviewed the{' '}
                       <Link to="/legal/privacy" className="underline hover:text-navy-950">
                         Privacy Policy
                       </Link>{' '}
@@ -421,7 +425,7 @@ export default function ApplicationPage({ mode = 'apply' }) {
                 </div>
 
                 <button type="submit" className="btn-primary-champagne">
-                  <span>Validate &amp; Preview Enquiry (Demo Only)</span>
+                  <span>Submit Application Enquiry</span>
                   <ArrowRight className="h-4 w-4" />
                 </button>
               </form>
@@ -431,7 +435,7 @@ export default function ApplicationPage({ mode = 'apply' }) {
           <aside className="space-y-6 lg:col-span-4">
             <div className="rounded-sm bg-navy-950 p-7 text-ivory-50">
               <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-champagne-300">
-                What Happens in Production
+                What Happens Next
               </span>
               <ul className="mt-4 space-y-3 text-xs leading-relaxed text-ivory-200/80">
                 <li>1. Initial profile review against your selected model.</li>
