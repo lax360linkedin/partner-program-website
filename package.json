@@ -5,9 +5,9 @@
   "type": "module",
   "description": "LAX360 Partner & Franchise Program — Public-facing frontend ecosystem operated by LAX360 Pvt Ltd",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "node ./node_modules/vite/bin/vite.js",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "preview": "node ./node_modules/vite/bin/vite.js preview"
   },
   "dependencies": {
     "@react-three/drei": "^9.117.3",
