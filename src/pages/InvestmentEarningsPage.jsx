@@ -16,7 +16,7 @@ export default function InvestmentEarningsPage() {
   useDocumentMeta({
     title: 'Investment, Earnings & ROI Calculators',
     description:
-      'Use separate business-planning calculators for Referral Partner commissions, Authorized Partner earnings, and Franchise investment & ROI across all seven LAX360 service categories.',
+      'Use separate business-planning calculators for Referral Partner commissions, Authorized Partner earnings, and Franchise investment & ROI across all six LAX360 service categories.',
     path: '/investment-earnings',
   });
 

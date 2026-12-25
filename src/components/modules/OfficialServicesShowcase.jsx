@@ -2,23 +2,15 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, ArrowUpRight, Clock, CheckCircle2, Sparkles } from 'lucide-react';
-import {
-  activeOfficialServices,
-  upcomingOfficialServices,
-} from '../../data/officialServices';
+import { useSiteData } from '../../context/SiteDataContext';
 import { MagneticTiltImage, CursorSpotlightSection } from '../motion/InteractiveEffects';
 import { SectionReveal } from '../common/UIPrimitives';
 
 /**
- * Editorial Showcase for the EXACT 7 official LAX360 service categories:
- *   Active (1–3): Education · Digital Marketing · IT & Software
- *   Upcoming (4–7): CAD Designing & Training · Artificial Intelligence ·
- *                   IoT, Embedded & Robotics · Blockchain & Web 3.0
- *
- * Strictly scoped to the active `mode` ('home' | 'referral' | 'authorized' | 'franchise' | 'opportunities'):
- * - Zero individual software product cards (no CRM/HR/Clinic/ERP product lists).
- * - Zero multi-model badge stacks.
- * - Zero "Product · Own Software Products" or "Franchise Concept" clutter labels.
+ * Editorial Showcase for the EXACT 6 official LAX360 service categories:
+ *   Available (1–3): Education · Digital Marketing · IT & Software
+ *   Upcoming (4–6):  CAD Designing & Training · AI, Blockchain & Web3.0 Solutions ·
+ *                    IoT, Embedded & Robotics
  */
 export function OfficialServicesShowcase({
   mode = 'home',
@@ -27,42 +19,45 @@ export function OfficialServicesShowcase({
   heading,
   subtitle,
   upcomingHeading = 'Upcoming Services — Under Development',
-  upcomingSubtitle = 'Four future categories currently under internal development. Register early interest to stay informed ahead of official launch.',
+  upcomingSubtitle = 'Future categories currently under internal development. Register early interest to stay informed ahead of official launch.',
   darkActiveBand = false,
 }) {
-  const [selectedUpcoming, setSelectedUpcoming] = useState(upcomingOfficialServices[0].id);
+  const { store } = useSiteData();
+  const activeOfficialServices = store.services.filter((s) => !s.isUpcoming);
+  const upcomingOfficialServices = store.services.filter((s) => s.isUpcoming);
+  const [selectedUpcoming, setSelectedUpcoming] = useState(upcomingOfficialServices[0]?.id || '');
   const contentKey = mode === 'opportunities' ? 'home' : mode;
 
   const defaultCopy = {
     home: {
       eyebrow: 'Official Service Categories',
-      heading: 'Seven Core Service Pathways.',
+      heading: 'Core Service Pathways.',
       subtitle:
-        'Explore our exact service portfolio across Education, Digital Marketing, and IT & Software, alongside four upcoming divisions currently under development.',
+        'Explore our active service portfolio across Education, Digital Marketing, and IT & Software, alongside upcoming divisions currently under development.',
     },
     referral: {
       eyebrow: 'Referral Partner · Service Portfolio',
-      heading: 'Seven Referral Service Categories.',
+      heading: 'Referral Service Categories.',
       subtitle:
-        'Introduce potential customers across Education, Digital Marketing, and IT & Software, and register early interest for four upcoming divisions under development.',
+        'Introduce potential customers across Education, Digital Marketing, and IT & Software, and register early interest for upcoming divisions under development.',
     },
     authorized: {
       eyebrow: 'Authorized Partner · Service Portfolio',
-      heading: 'Seven Authorized Partner Categories.',
+      heading: 'Authorized Partner Categories.',
       subtitle:
-        'Build business development opportunities across Education, Digital Marketing, and IT & Software, with early-interest access to four upcoming divisions.',
+        'Build business development opportunities across Education, Digital Marketing, and IT & Software, with early-interest access to upcoming divisions.',
     },
     franchise: {
       eyebrow: 'Franchise · Service Portfolio',
-      heading: 'Seven Franchise Service Categories.',
+      heading: 'Franchise Service Categories.',
       subtitle:
-        'Establish your local business across Education, Digital Marketing, and IT & Software, and register early interest for four upcoming divisions.',
+        'Establish your local business across Education, Digital Marketing, and IT & Software, and register early interest for upcoming divisions.',
     },
     opportunities: {
       eyebrow: 'Official Service Categories',
-      heading: 'Seven Service Categories. One Ecosystem.',
+      heading: 'Core Service Categories. One Ecosystem.',
       subtitle:
-        'LAX360 organizes every partner and franchise opportunity under seven clear service categories rather than scattered software product listings.',
+        'LAX360 organizes every partner and franchise opportunity under clear service categories rather than scattered software product listings.',
     },
   }[mode];
 
@@ -106,7 +101,7 @@ export function OfficialServicesShowcase({
               }`}
             >
               <span className="h-2 w-2 rounded-full bg-champagne-500" aria-hidden="true" />
-              <span>7 Service Categories</span>
+              <span>Official Service Categories</span>
             </div>
           </SectionReveal>
 
@@ -236,7 +231,7 @@ export function OfficialServicesShowcase({
 
                         {mode === 'home' && (
                           <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-navy-900/45">
-                            0{srv.order} / 07
+                            0{srv.order}
                           </span>
                         )}
                         {mode !== 'home' && (
@@ -288,8 +283,8 @@ export function OfficialServicesShowcase({
             </Link>
           </div>
 
-          {/* 4-Column Architectural Image Showcase Grid */}
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {/* 3-Column Architectural Image Showcase Grid */}
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
             {upcomingOfficialServices.map((srv) => {
               const copy = srv[contentKey] || srv.home;
               const isFocused = selectedUpcoming === srv.id;

@@ -7,6 +7,7 @@ import { FaqAccordion } from '../components/common/FaqAccordion';
 import { onboardingJourney, partnershipModelList, whoCanJoinCategories } from '../data/partnershipModels';
 import { resourcesList, resourceCategories } from '../data/resourcesData';
 import { siteConfig } from '../config/siteConfig';
+import { useSiteData } from '../context/SiteDataContext';
 
 export function EligibilityPage() {
   useDocumentMeta({
@@ -212,6 +213,7 @@ export function SuccessStoriesPage() {
 }
 
 export function ResourcesPage() {
+  const { store } = useSiteData();
   const [cat, setCat] = useState('All');
   const [selectedNotice, setSelectedNotice] = useState(null);
 
@@ -221,7 +223,7 @@ export function ResourcesPage() {
     path: '/resources',
   });
 
-  const filtered = resourcesList.filter((r) => cat === 'All' || r.category === cat);
+  const filtered = store.resources.filter((r) => cat === 'All' || r.category === cat);
 
   return (
     <div className="bg-ivory-50">

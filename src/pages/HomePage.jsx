@@ -185,14 +185,13 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Hero Key-Spec Trust Strip (verified lax360.in facts only) */}
+        {/* Hero Key-Spec Trust Strip */}
         <div className="relative z-10 border-t border-ivory-50/12 bg-navy-950/65 backdrop-blur-md">
-          <div className="container-editorial grid grid-cols-2 divide-y divide-ivory-50/10 sm:grid-cols-4 sm:divide-x sm:divide-y-0">
+          <div className="container-editorial grid grid-cols-1 divide-y divide-ivory-50/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
             {[
-              { value: '3 Models', label: 'Referral · Authorized · Franchise' },
-              { value: '7 Services', label: 'Core & Upcoming Categories' },
-              { value: '53 Courses', label: 'Across 11 Certification Categories' },
-              { value: '3 Branches', label: 'Salem · Bangalore · Mumbai' },
+              { value: 'Partnership Models', label: 'Referral · Authorized · Franchise' },
+              { value: 'Service Categories', label: 'Education · Marketing · IT & Upcoming' },
+              { value: 'Courses', label: 'Certification & Internship Programmes' },
             ].map((stat) => (
               <div key={stat.label} className="px-4 py-3.5 text-center sm:text-left">
                 <div className="font-display text-xl font-semibold text-champagne-300 sm:text-2xl">
@@ -406,8 +405,8 @@ export default function HomePage() {
             {[
               {
                 title: 'Authorized Partner',
-                eyebrow: 'Sales & Collaboration Model',
-                desc: 'Agreement-governed commission opportunities tied to eligible successful business conversions. Commercial schedules are shared directly during formal consultation.',
+                eyebrow: '₹50,000 Package · Sales & Collaboration',
+                desc: '₹50,000 Authorized Partner package with registration, training, branding & tools, plus agreement-governed commission opportunities on eligible business conversions.',
                 to: '/investment-earnings?tab=authorized',
               },
               {
@@ -508,9 +507,9 @@ export default function HomePage() {
             heading: 'Software, Web & ERP Collaboration',
             description: 'Partners focus on opportunities while LAX360 executes approved technical delivery.',
             items: [
-              'Custom software, 10 website types & Android/iOS mobile apps',
-              'Own products: CRM, HR, Clinic/Hospital, Smart Billing & POS, ERP',
-              'Headless SaaS, API & third-party integration scoping',
+              'Custom software, web applications & Android/iOS mobile apps',
+              'All website types: static, dynamic, e-commerce & 3D animated',
+              'Custom digital products, Headless SaaS, APIs & integrations',
               'No full local dev team required under IT centralized delivery',
             ],
           },
@@ -530,11 +529,11 @@ export default function HomePage() {
           {
             id: 'edu',
             label: 'Education & Training',
-            tag: '53 Courses · 11 Categories',
+            tag: 'Education & Training',
             heading: 'Academic & Institutional Enablement',
             description: 'Structured learning tracks without unapproved government/university accreditation claims.',
             items: [
-              '53 certification courses incl. Full Stack with AI & Cloud/DevOps',
+              'Certification courses incl. Full Stack with AI & Cloud/DevOps',
               '15-day, 30-day & long-term internships + academic projects',
               'Faculty/staff orientation & sample programme outlines',
               'Education CRM tools (where enabled & system ready)',
@@ -578,7 +577,7 @@ export default function HomePage() {
           { title: 'Authorized Boardroom', tag: 'Authorized Partner', image: assetRegistry.authorizedPartner, caption: 'Editorial visual representing executive sales coordination and pre-sales collaboration.' },
           { title: 'Networking Atrium', tag: 'Referral Partner', image: assetRegistry.referralPartner, caption: 'Editorial visual representing lightweight, consent-based network referrals.' },
           { title: 'Franchise Centre', tag: 'Franchise', image: assetRegistry.franchiseCenter, caption: 'Architectural visualization showcasing the LAX360 franchise environment.' },
-          { title: 'Education Studio', tag: 'Education', image: assetRegistry.educationTraining, caption: 'Editorial visual for 53 certification courses, internships, workshops & corporate training.' },
+          { title: 'Education Studio', tag: 'Education', image: assetRegistry.educationTraining, caption: 'Editorial visual for certification courses, internships, workshops & corporate training.' },
           { title: 'Creative Agency Desk', tag: 'Digital Marketing', image: assetRegistry.digitalMarketing, caption: 'SEO, social media management, paid advertising, branding & video/reels production.' },
           { title: 'IT & Software Studio', tag: 'IT & Software', image: assetRegistry.softwareIt, caption: 'Centralized engineering covering custom software, web & mobile apps, ERP/CRM & workflow integrations.' },
           { title: 'CAD Design Studio', tag: 'CAD Designing & Training', image: assetRegistry.cadDesign, caption: 'Upcoming CAD engineering, drafting, and training division (under development).' },

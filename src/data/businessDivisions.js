@@ -29,80 +29,60 @@ export const ownedSoftwareProducts = [
 
 export const softwareServiceGroups = [
   {
-    group: 'Build',
-    count: 8,
+    group: 'All Types of Websites',
+    items: [
+      'Static Websites',
+      'Dynamic Websites',
+      'E-Commerce Websites',
+      '3D Animation & Interactive Websites',
+      'Corporate & Portfolio Websites',
+      'CMS-Based & AI-Powered Websites',
+    ],
+  },
+  {
+    group: 'Web Applications & Custom Software',
     items: [
       'Custom Software Development',
-      'Website Development',
       'Web Application Development',
-      'Mobile Application Development',
-      'Business Application Development',
-      'Enterprise Software Solutions',
+      'Business & Enterprise Software',
+      'ERP & CRM Solutions',
       'SaaS Product Development',
-      'E-commerce Development',
+      'Custom Digital Products',
     ],
   },
   {
-    group: 'Run the Business',
-    count: 1,
-    items: ['ERP & CRM Solutions'],
-  },
-  {
-    group: 'Platforms & Integration',
-    count: 3,
+    group: 'Mobile Applications',
     items: [
-      'Headless SaaS & API Solutions',
-      'AI Workflow Automations & Integrations',
-      'Third-Party Software Integrations',
+      'Android & iOS Mobile Applications',
+      'Cross-Platform Business Apps',
+      'Appointment & Booking Apps',
+      'Field Staff & Operations Apps',
+      'Business Billing & Inventory Apps',
+      'Custom Mobile App Solutions',
     ],
   },
   {
-    group: 'Advice & Support',
-    count: 2,
-    items: ['IT Consulting & Technology Solutions', 'Software Maintenance & Support'],
-  },
-  {
-    group: 'Headless SaaS & API Solutions',
-    count: 12,
+    group: 'Custom Products, APIs & Integrations',
     items: [
-      'API Hub Development',
-      'Headless Backend Development',
-      'Multi-Tenant SaaS Development',
-      'White-Label SaaS Solutions',
-      'Authentication APIs',
-      'Billing & Subscription APIs',
-      'Payment Gateway Integration',
-      'Booking & Appointment APIs',
-      'CRM APIs',
-      'Notification APIs',
-      'File & Media APIs',
-      'AI APIs',
+      'Headless SaaS & Backend APIs',
+      'Payment Gateway & Third-Party Integrations',
+      'Multi-Tenant & White-Label Solutions',
+      'Authentication, Notification & Media APIs',
     ],
   },
   {
-    group: 'AI Workflow Automations & Integrations',
-    count: 8,
+    group: 'AI Workflow Automations',
     items: [
-      'n8n Workflow Automation',
-      'Business Process Automation',
-      'WhatsApp Automation',
-      'Email Automation',
-      'CRM Automation',
-      'AI Agent Workflows',
-      'Third-Party Application Integration',
-      'Webhook Integration',
+      'n8n & Business Process Automation',
+      'WhatsApp, Email & CRM Automation',
+      'AI Agent Workflows & Webhook Integrations',
     ],
   },
   {
-    group: 'Mobile & Business Applications',
-    count: 6,
+    group: 'Consulting & Ongoing Support',
     items: [
-      'Appointment Booking Applications',
-      'Field Staff & Task Tracking Applications',
-      'Employee Location Tracking Applications',
-      'Business Billing Applications',
-      'Inventory Management Applications',
-      'Custom Business Mobile Applications',
+      'IT Consulting & Technology Solutions',
+      'Software Maintenance & Support',
     ],
   },
 ];
@@ -245,24 +225,24 @@ export const businessDivisions = [
     themeKey: 'softwareIt',
     shortName: 'Software & IT',
     name: 'Software & IT Services',
-    eyebrow: 'Division 01 · 40 Services · 11 Owned Products',
+    eyebrow: 'Division 01 · Software & IT Services',
     headline: 'Build Business Opportunities Through Technology.',
     summary:
-      'Connect organizations with 40 structured IT services across 7 groups — custom software, 10 website types, web & mobile apps, ERP/CRM, 12 Headless SaaS & API solutions, 8 live AI workflow automations, and 11 owned LAX360 software products.',
+      'Connect organizations with structured IT services — mobile applications, custom software, web applications, all types of websites (static, dynamic, e-commerce, 3D animated), custom products, APIs, and live workflow automations.',
     description:
-      'LAX360 organizes its active technology capabilities across seven clear pillars: Build, Run the Business, Platforms & Integration, Advice & Support, Headless SaaS & API Solutions, AI Workflow Automations & Integrations, and Mobile & Business Applications — backed by 11 proprietary software products.',
+      'LAX360 delivers end-to-end technology services including mobile applications, custom software development, web applications, all types of websites (static, dynamic, corporate, e-commerce, and 3D animated), custom digital products, Headless SaaS & APIs, and live workflow automations.',
     accentHex: '#5CA0F2',
     surfaceBg: 'bg-[#07152E]',
     image: assetRegistry.softwareIt,
     status: '',
     applicableModels: ['authorized', 'referral', 'franchise'],
     featuredServices: [
-      'Custom, Business & Enterprise Software (8 Services)',
-      '10 Website Types & E-commerce Platforms',
-      'Headless SaaS & API Solutions (12 APIs)',
-      'AI Workflow Automations & Integrations (8 Live Services)',
-      'Mobile & Business Applications (6 App Categories)',
-      '11 Owned Products (CRM, HR, Clinic, Billing, ERP, LMS)',
+      'Mobile Applications & Custom Software Development',
+      'Web Applications & Scalable SaaS Platforms',
+      'All Website Types (Static, Dynamic, E-Commerce, 3D Animated)',
+      'Custom Digital Products & Enterprise Systems',
+      'Headless SaaS, APIs & Third-Party Integrations',
+      'AI Workflow Automations & Maintenance Support',
     ],
     partnerValue:
       'High-relevance recurring demand across healthcare, manufacturing, retail, trading, education, and B2B services — delivered centrally by LAX360.',
@@ -277,7 +257,7 @@ export const businessDivisions = [
     eyebrow: 'Division 02 · Workflows Available · Standalone AI Coming Soon',
     headline: 'Create Business Opportunities with Intelligent Technology.',
     summary:
-      'Available today: 8 AI Workflow Automation & Integration services (n8n, WhatsApp, email, CRM, webhooks, business process automation). Separate standalone AI Solutions division (12 services incl. AI Bots, Employees, Voice & Multi-Agent Systems) is Coming Soon.',
+      'Available today: AI Workflow Automation & Integration services (n8n, WhatsApp, email, CRM, webhooks, business process automation). Separate standalone AI Solutions division (AI Bots, Employees, Voice & Multi-Agent Systems) is Coming Soon.',
     description:
       'Practical AI Workflow Automations & Integrations are open today under Software & IT Services, connecting existing business tools with classifying, drafting, and routing intelligence. The standalone Artificial Intelligence Solutions division covering AI Employees, Voice Assistants, Receptionists, and Multi-Agent Systems is currently Under Development — register early interest today.',
     accentHex: '#BFB2FF',
@@ -305,10 +285,10 @@ export const businessDivisions = [
     themeKey: 'educationTraining',
     shortName: 'Education & Training',
     name: 'Education & Training',
-    eyebrow: 'Division 03 · 53 Courses · 11 Categories',
+    eyebrow: 'Division 03 · Courses & Training',
     headline: 'Empower Careers. Create Educational Business Opportunities.',
     summary:
-      '53 structured certification courses across 11 categories, 15/30-day & long-term internships, academic projects, workshops, seminars, FDPs, college & corporate training, plus CADPOINT authorized education programmes.',
+      'Structured certification courses, internships, academic projects, workshops, seminars, FDPs, college & corporate training, plus CADPOINT authorized education programmes.',
     description:
       'Official LAX360 Education spans 5 Authorized Partner tracks (Academic Institutional, Authorized Training, Corporate Training, Technology & Industry, Education Business Partner), 5 Referral tracks (Individual, College, Consultant, Business, Student Ambassador), and 3 unpriced Franchise tiers (Basic Starter, Standard Professional, Premium Advanced).',
     accentHex: '#5BB696',
@@ -317,8 +297,8 @@ export const businessDivisions = [
     status: '',
     applicableModels: ['authorized', 'referral', 'franchise'],
     featuredServices: [
-      '53 Certification Courses Across 11 Categories',
-      'Full Stack Development with AI (5 Tracks)',
+      'IT & Digital Certification Courses',
+      'Full Stack Development with AI',
       'Internships (15-Day, 30-Day & Long-Term)',
       'Final-Year, Mini & Major Academic Projects',
       'Workshops, Seminars & Faculty Development',
@@ -363,19 +343,19 @@ export const businessDivisions = [
 ];
 
 /**
- * Complete verified Upcoming Divisions from https://lax360.in/
- * (38 planned services across 4 divisions — strictly marked Under Development / Coming Soon)
+ * Complete verified Upcoming Divisions
+ * (38 planned services across 3 consolidated divisions — marked Under Development / Coming Soon)
  */
 export const upcomingDivisions = [
   {
-    id: 'ai-solutions',
-    title: 'Artificial Intelligence Solutions',
-    status: 'Coming Soon · Under Development',
-    serviceCount: 12,
+    id: 'ai-blockchain-web3',
+    title: 'AI, Blockchain & Web3.0 Solutions',
+    status: 'Under Development · Coming Soon',
+    serviceCount: 19,
     ctaLabel: 'Register Your Interest',
     description:
-      'Standalone AI division separate from our active AI Workflow Automations under Software & IT. Planned for business sales, support, reception, operations, CRM, and decision intelligence.',
-    targetCustomers: 'SMEs, customer support desks, front-office/reception teams, sales pipelines, leadership teams & individuals.',
+      'Consolidated future division uniting standalone Artificial Intelligence solutions (AI bots, AI employees, voice assistants, multi-agent BI) with Blockchain & Web3.0 capabilities (smart contracts, DApps, verifiable digital identity, and enterprise ledgers).',
+    targetCustomers: 'SMEs, customer support desks, front-office teams, enterprises, digital platforms & supply-chain organizations.',
     futurePartnership: 'Planned Referral, Authorized & Franchise interest registration open (commercial launch pending).',
     services: [
       'AI Bots & Intelligent Assistants',
@@ -390,6 +370,13 @@ export const upcomingDivisions = [
       'Multi-Agent AI Systems',
       'AI-Powered Business Intelligence',
       'Custom AI Solutions',
+      'Blockchain Application Development',
+      'Web 3.0 Development',
+      'Smart Contract Development',
+      'Decentralized Applications (DApps)',
+      'Blockchain Integrations',
+      'Digital Identity Solutions',
+      'Enterprise Blockchain Solutions',
     ],
   },
   {
@@ -435,26 +422,6 @@ export const upcomingDivisions = [
       'Architectural Design',
       'CAD Software Training',
       'Professional Engineering Training',
-    ],
-  },
-  {
-    id: 'blockchain-web3',
-    title: 'Blockchain & Web 3.0',
-    status: 'Under Development · Register Your Interest',
-    serviceCount: 7,
-    ctaLabel: 'Register Your Interest',
-    description:
-      'Enterprise distributed ledger, verifiable digital identity, smart contract, and decentralized application capabilities designed to integrate alongside existing business software.',
-    targetCustomers: 'Enterprises, digital platforms, supply-chain teams & organizations requiring verifiable transaction records.',
-    futurePartnership: 'Register early interest for future Referral, Authorized & Franchise announcements.',
-    services: [
-      'Blockchain Application Development',
-      'Web 3.0 Development',
-      'Smart Contract Development',
-      'Decentralized Applications (DApps)',
-      'Blockchain Integrations',
-      'Digital Identity Solutions',
-      'Enterprise Blockchain Solutions',
     ],
   },
 ];

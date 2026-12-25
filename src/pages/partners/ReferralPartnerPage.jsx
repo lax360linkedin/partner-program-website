@@ -85,23 +85,6 @@ export default function ReferralPartnerPage() {
             </div>
           </div>
         </div>
-
-        {/* Referral Hero Key-Spec Strip */}
-        <div className="relative z-10 mt-10 border-t border-ivory-50/12 bg-teal-950/65 backdrop-blur-md">
-          <div className="container-editorial grid grid-cols-2 divide-y divide-ivory-50/10 sm:grid-cols-4 sm:divide-x sm:divide-y-0">
-            {[
-              { value: '5 Tracks', label: 'Incl. Student Ambassador' },
-              { value: 'Zero Ops', label: 'No Office or Sales Calls Needed' },
-              { value: 'Monthly', label: 'Bank / UPI Payout Cycle' },
-              { value: 'No Minimum', label: 'Eligible Payout Threshold' },
-            ].map((s) => (
-              <div key={s.label} className="px-4 py-3.5">
-                <div className="font-display text-xl font-semibold text-[#7DD3C0]">{s.value}</div>
-                <div className="text-[10px] uppercase tracking-[0.13em] text-ivory-200/70">{s.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
       </section>
 
       {/* Overview & Photo */}
@@ -172,7 +155,7 @@ export default function ReferralPartnerPage() {
             {[
               { n: '01', t: 'Zero Delivery Risk', d: 'LAX360 executes scoping, quotes, contracts & project delivery end to end.' },
               { n: '02', t: 'First Valid Lead', d: 'Verified first-submitted referrals protect ownership transparently.' },
-              { n: '03', t: 'Multi-Division Reach', d: 'Refer software, ERP/CRM, 53 courses, SEO, ads & live AI workflows.' },
+              { n: '03', t: 'Multi-Division Reach', d: 'Refer software, ERP/CRM, courses, SEO, ads & live AI workflows.' },
               { n: '04', t: 'No Minimum Payout', d: 'Eligible commission consolidates monthly via bank or UPI transfer.' },
               { n: '05', t: 'Flexible Schedule', d: 'Earn alongside your career, campus role, freelance work, or consultancy.' },
             ].map((item) => (

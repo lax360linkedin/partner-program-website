@@ -113,7 +113,7 @@ export const partnershipModels = {
       'Zero office/premises mandate (except Education Training Partners operating approved classrooms).',
     ],
     investmentNote:
-      'Registration is listed as free on official lax360.in overview and IT Authorized Partner pages. Exact commission percentages, settlement schedules, and commercial terms are never published publicly — they depend on the approved product, service, deal, and signed Partner Agreement.',
+      'The Authorized Partner fee is ₹50,000, with training & onboarding, marketing & branding setup, and business tools & resources included. Exact commission percentages, settlement schedules, and commercial terms depend on the approved product, service, deal, and signed Partner Agreement.',
     workflow: [
       { step: '01', title: 'Identify Opportunity', detail: 'Spot businesses or institutions with active IT, education, digital marketing, or automation needs.' },
       { step: '02', title: 'Register Valid Lead', detail: 'Submit lead details through approved channels to preserve first valid lead ownership.' },
@@ -188,7 +188,7 @@ export const partnershipModels = {
       {
         title: 'Wide Service Applicability',
         description:
-          'Refer contacts needing websites, custom software, ERP/CRM, billing apps, AI workflow automation, digital marketing, or 53 IT certification courses.',
+          'Refer contacts needing websites, custom software, ERP/CRM, billing apps, AI workflow automation, digital marketing, or IT certification courses.',
       },
     ],
     whoCanJoin: [
@@ -472,7 +472,7 @@ export const whoCanJoinCategories = [
 export const ecosystemPillars = [
   {
     title: 'Multiple Business Opportunities',
-    description: 'Active IT & Software, Education (53 courses), Digital Marketing, and live AI Workflow Automations.',
+    description: 'IT & Software, Education (Courses), Digital Marketing, and AI Workflow Automations.',
   },
   {
     title: 'Flexible Partnership Models',

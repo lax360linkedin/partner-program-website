@@ -198,7 +198,7 @@ export const catalogueItems = [
     kind: 'Service',
     divisionId: 'software-it',
     category: 'Software & IT Services',
-    title: 'Website (10 Types) & E-commerce Development',
+    title: 'Website & E-commerce Development',
     shortDesc: 'Static, Dynamic, Corporate, E-commerce, Portfolio, Landing, CMS, AI-Powered, Interactive & 3D Animated websites.',
     overview:
       'Official lax360.in website capabilities span 10 distinct formats — from crisp corporate and portfolio sites to CMS-based portals, AI-powered web experiences, interactive showcases, 3D animated sites, and full e-commerce storefronts.',
@@ -371,17 +371,17 @@ export const catalogueItems = [
     earningNote: 'Not yet active for commercial commission commitments.',
   },
 
-  // Education & Training (53 Certification Courses across 11 Categories!)
+  // Education & Training (Courses & Training Programmes)
   {
     id: 'it-certification-courses',
     slug: 'it-certification-courses',
     kind: 'Programme',
     divisionId: 'education-training',
     category: 'Education & Training',
-    title: '53 IT Certification Courses (11 Categories)',
+    title: 'IT Certification Courses',
     shortDesc: 'Python, Java, Web, Full Stack with AI, Testing, AWS/Azure/GCP, DevOps, Data Science/ML, Cyber Security, Digital Marketing & Frameworks.',
     overview:
-      'Official LAX360 Education catalogue spans 53 structured certification tracks across 11 categories — including Full Stack Development with AI (MERN, MEAN, Java, Python, PHP), Cloud, DevOps, Data Science & ML, Power BI/Tableau, Cyber Security, and Digital Marketing.',
+      'Official LAX360 Education catalogue spans structured certification tracks across technical and digital domains — including Full Stack Development with AI (MERN, MEAN, Java, Python, PHP), Cloud, DevOps, Data Science & ML, Power BI/Tableau, Cyber Security, and Digital Marketing.',
     problemsSolved: [
       'Gap between academic syllabi and modern industry tooling',
       'Learners needing guided practical projects and structured mentorship',

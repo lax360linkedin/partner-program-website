@@ -553,9 +553,6 @@ export function AuthorizedBusinessCalculator({ showHeader = true, accentHex = '#
                   Estimated Investment Structure
                 </h3>
               </div>
-              <span className="shrink-0 rounded-sm bg-amber-100 px-2 py-0.5 text-[9.5px] font-semibold uppercase tracking-[0.1em] text-amber-900">
-                Provisional · Not Official
-              </span>
             </div>
 
             <dl className="mt-4 divide-y divide-navy-950/10 border-y border-navy-950/10 text-xs">

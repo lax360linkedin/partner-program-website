@@ -20,7 +20,6 @@ import { getOpportunity, getOpportunitiesByModel } from '../data/divisionOpportu
 import {
   divisionBySlug,
   softwareServiceGroups,
-  ownedSoftwareProducts,
   websiteTypes,
   educationCourseCategories,
   digitalMarketingCoreServices,
@@ -147,21 +146,6 @@ export default function OpportunityDeepDivePage({ modelProp }) {
             </div>
           </div>
         </div>
-
-        {heroSpecs.length > 0 && (
-          <div className="relative z-10 border-t border-ivory-50/12 bg-black/35 backdrop-blur-md">
-            <div className="container-editorial grid grid-cols-2 divide-y divide-ivory-50/10 sm:grid-cols-4 sm:divide-x sm:divide-y-0">
-              {heroSpecs.map((s) => (
-                <div key={s.label} className="px-4 py-3.5">
-                  <div className="font-display text-xl font-semibold" style={{ color: div.accentHex }}>
-                    {s.value}
-                  </div>
-                  <div className="text-[10px] uppercase tracking-[0.13em] text-ivory-200/70">{s.label}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
       </section>
 
       {/* 2. Sticky Page Navigation */}
@@ -365,7 +349,7 @@ export default function OpportunityDeepDivePage({ modelProp }) {
             <>
               <ModuleHeader
                 moduleName="Official IT Portfolio"
-                heading="40 Software & IT Services + 11 Owned Products"
+                heading="Software & IT Services + Owned Products"
                 description="Every service and proprietary application below is backed by LAX360’s centralized engineering and delivery teams."
                 accentHex={div.accentHex}
               />
@@ -374,7 +358,6 @@ export default function OpportunityDeepDivePage({ modelProp }) {
                   <div key={g.group} className="rounded-sm border border-navy-950/12 bg-white p-6">
                     <div className="flex items-center justify-between border-b border-navy-950/10 pb-2.5">
                       <h3 className="font-display text-xl font-semibold text-navy-950">{g.group}</h3>
-                      <span className="font-mono text-xs text-champagne-600">{g.count}</span>
                     </div>
                     <ul className="mt-3 space-y-1.5 text-xs text-navy-900/80">
                       {g.items.map((it) => (
@@ -385,16 +368,10 @@ export default function OpportunityDeepDivePage({ modelProp }) {
                 ))}
               </div>
               <div className="rounded-sm border border-navy-950/12 bg-white p-7">
-                <h3 className="font-display text-2xl font-semibold text-navy-950">11 Owned LAX360 Products</h3>
-                <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  {ownedSoftwareProducts.map((p) => (
-                    <div key={p.name} className="rounded-sm bg-ivory-50 p-3.5 text-xs">
-                      <div className="font-semibold text-navy-950">{p.name}</div>
-                      <p className="mt-1 text-navy-900/70">{p.summary}</p>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-5 flex flex-wrap gap-2">
+                <h3 className="font-display text-2xl font-semibold text-navy-950">
+                  All Types of Websites, Web Apps &amp; Custom Products
+                </h3>
+                <div className="mt-4 flex flex-wrap gap-2">
                   {websiteTypes.map((wt) => (
                     <span key={wt} className="rounded-sm border border-navy-950/12 px-2.5 py-1 text-[11px] font-medium">
                       {wt}
@@ -410,7 +387,7 @@ export default function OpportunityDeepDivePage({ modelProp }) {
             <>
               <ModuleHeader
                 moduleName="Official Education Syllabus"
-                heading="53 Certification Courses Across 11 Categories"
+                heading="Certification Courses & Training Programmes"
                 description="Comprehensive technical and digital curriculum paired with internships, academic projects, workshops, and corporate training."
                 accentHex={div.accentHex}
               />

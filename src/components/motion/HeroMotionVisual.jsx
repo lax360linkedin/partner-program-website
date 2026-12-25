@@ -7,6 +7,7 @@ import { assetRegistry } from '../../data/assetRegistry';
 const HOME_ORBITS = [
   { label: 'Referral Partner', sub: 'Network', to: '/partners/referral', x: 64, y: 8, color: '#5FD1BA' },
   { label: 'Authorized Partner', sub: 'Collaboration', to: '/partners/authorized', x: 6, y: 14, color: '#7FA9EB' },
+  { label: 'IT & Software', sub: 'Web · Apps · Custom', to: '/opportunities/software-it', x: 70, y: 42, color: '#5CA0F2' },
   { label: 'Franchise', sub: 'Establishment', to: '/franchise', x: 68, y: 78, color: '#D4B475' },
   { label: 'Education', sub: 'Courses & Training', to: '/opportunities/education-training', x: 2, y: 68, color: '#5BB696' },
   { label: 'Digital Marketing', sub: 'Brand Growth', to: '/opportunities/digital-marketing', x: 32, y: 90, color: '#E0824E' },
@@ -24,6 +25,7 @@ export function HomeEditorialHeroVisual({ onHoverLabel }) {
   const imgFor = (label) => {
     if (label === 'Authorized Partner') return assetRegistry.authorizedPartner;
     if (label === 'Referral Partner') return assetRegistry.referralPartner;
+    if (label === 'IT & Software') return assetRegistry.softwareIt;
     if (label === 'Education') return assetRegistry.educationTraining;
     if (label === 'Digital Marketing') return assetRegistry.digitalMarketing;
     return assetRegistry.franchiseCenter;

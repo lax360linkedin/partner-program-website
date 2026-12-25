@@ -6,6 +6,7 @@ import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import { FluidShaderCanvas } from '../components/motion/FluidShaderCanvas';
 import { businessDivisions } from '../data/businessDivisions';
 import { siteConfig } from '../config/siteConfig';
+import { useSiteData } from '../context/SiteDataContext';
 
 /**
  * Shared frontend-only form powering:
@@ -35,6 +36,7 @@ const INITIAL_FORM = {
 };
 
 export default function ApplicationPage({ mode = 'apply' }) {
+  const { addEnquiry } = useSiteData();
   const [searchParams] = useSearchParams();
   const [form, setForm] = useState(INITIAL_FORM);
   const [errors, setErrors] = useState({});
@@ -106,6 +108,19 @@ export default function ApplicationPage({ mode = 'apply' }) {
       setErrors(v);
       return;
     }
+    addEnquiry({
+      fullName: form.fullName,
+      phone: form.phone,
+      email: form.email,
+      city: form.city,
+      state: form.state,
+      model: form.model,
+      division: form.division,
+      occupation: form.occupation,
+      organizationName: form.organizationName,
+      notes: form.message || form.interests,
+      source: mode === 'consultation' ? 'Book Consultation' : mode === 'contact' ? 'Contact Enquiry' : 'Partner Application',
+    });
     setDemoPreviewReady(true);
     window.scrollTo({ top: 180, behavior: 'smooth' });
   };

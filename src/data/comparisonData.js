@@ -24,10 +24,10 @@ export const comparisonRows = [
     franchise: 'From local business operations (not guaranteed); commission N/A',
   },
   {
-    criterion: 'Registration Fee (lax360.in)',
-    authorized: 'Free under approved general/IT partner model (confirm Education terms)',
+    criterion: 'Package Investment / Registration',
+    authorized: '₹50,000 Authorized Partner package (registration, training, branding & tools)',
     referral: 'Free on general/IT pages (confirm Education Referral FAQ Q18 policy)',
-    franchise: 'Available upon consultation and confirmed in the signed Franchise Agreement',
+    franchise: '₹5L, ₹10L & ₹25L packages (terms confirmed in signed Franchise Agreement)',
   },
   {
     criterion: 'Settlement & Payout Rules',
@@ -104,7 +104,7 @@ export const finderQuestions = [
     options: [
       { value: 'software-it', label: 'Software & IT Services (incl. AI Workflow Automations)', score: { authorized: 1, referral: 1, franchise: 1 } },
       { value: 'ai-automation', label: 'AI & Automation (Live Workflows & Planned AI Division)', score: { authorized: 1, referral: 1, franchise: 0 } },
-      { value: 'education-training', label: 'Education & Training (53 Certification Courses)', score: { authorized: 1, referral: 1, franchise: 2 } },
+      { value: 'education-training', label: 'Education & Training (Certification Courses)', score: { authorized: 1, referral: 1, franchise: 2 } },
       { value: 'digital-marketing', label: 'Digital Marketing', score: { authorized: 1, referral: 1, franchise: 1 } },
     ],
   },

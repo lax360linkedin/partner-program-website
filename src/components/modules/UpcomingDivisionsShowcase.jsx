@@ -24,7 +24,7 @@ export function UpcomingDivisionsShowcase({ id = 'upcoming', modelHint = '' }) {
               Upcoming Business Divisions.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ivory-200/75 sm:text-base">
-              Four expanding divisions currently under internal development (38 planned services).
+              Three expanding divisions currently under internal development (38 planned services).
               These offerings are not yet open for commercial orders — register early interest to
               stay informed ahead of official launch.
             </p>

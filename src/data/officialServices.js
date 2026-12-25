@@ -1,18 +1,13 @@
 import { assetRegistry } from './assetRegistry';
 
 /**
- * Single Source of Truth — EXACT 7 Main Service Categories
- * matching the `Partner With Us` dropdown menus on https://lax360.in/
- * (Referral Partner, Authorized Partner, and Franchise).
- *
- * Exact order & official availability status:
- * 1. Education                  — Active
- * 2. Digital Marketing          — Active
- * 3. IT & Software              — Active
- * 4. CAD Designing & Training   — Under Development
- * 5. Artificial Intelligence    — Under Development
- * 6. IoT, Embedded & Robotics   — Under Development
- * 7. Blockchain & Web 3.0       — Under Development
+ * Single Source of Truth — EXACT 6 Main Service Categories
+ * 1. Education                           — Available
+ * 2. Digital Marketing                   — Available
+ * 3. IT & Software                       — Available
+ * 4. CAD Designing & Training            — Under Development
+ * 5. AI, Blockchain & Web3.0 Solutions   — Under Development
+ * 6. IoT, Embedded & Robotics            — Under Development
  */
 export const officialServices = [
   {
@@ -28,7 +23,7 @@ export const officialServices = [
     image: assetRegistry.educationTraining,
     divisionPath: '/opportunities/education-training',
     highlights: [
-      '53 Certification Courses Across 11 Categories',
+      'Certification Courses & Career Tracks',
       '15-Day, 30-Day & Long-Term Internships',
       'Academic Projects, Workshops & FDPs',
       'College, Corporate & CADPOINT Programmes',
@@ -66,13 +61,13 @@ export const officialServices = [
       to: '/partners/authorized/education-training',
     },
     franchise: {
-      tagline: 'Three Unpriced Tiers · Basic, Standard & Premium',
+      tagline: 'Three Franchise Tiers · Basic, Standard & Premium',
       summary:
         'Establish an approved local LAX360 Education & Skill Development Centre delivering certification courses, internships, academic projects, and workshops inside an agreed territory with academic and branding support.',
       keyPoints: [
         'Dedicated reception, classrooms, computer lab & faculty setup',
-        'Three format concepts finalised privately during consultation',
-        'Curriculum across 53 courses, orientation & operational playbooks',
+        'Three format tiers available for consultation',
+        'Curriculum across courses, orientation & operational playbooks',
       ],
       audience: 'Educators, institute owners & investors building a training centre',
       ctaLabel: 'Explore Education Franchise',
@@ -156,14 +151,14 @@ export const officialServices = [
     image: assetRegistry.softwareIt,
     divisionPath: '/opportunities/software-it',
     highlights: [
-      'Custom Software, Web & Mobile App Development',
-      '10 Website Types & E-commerce Platforms',
-      'ERP, CRM, Headless SaaS & API Solutions',
-      'Live AI Workflow Automations & Integrations',
+      'Mobile Applications & Custom Software Development',
+      'Web Applications & Custom Business Products',
+      'All Types of Websites (Static, Dynamic, E-Commerce, 3D Animated)',
+      'APIs, Headless SaaS & Live Workflow Automations',
     ],
     home: {
       summary:
-        'Comprehensive technology services spanning custom software, websites, mobile applications, enterprise solutions, ERP/CRM systems, APIs, and live workflow integrations.',
+        'Full-spectrum IT services spanning mobile applications, custom software, web applications, all types of websites (static, dynamic, e-commerce, 3D animation), custom products, and workflow integrations.',
       ctaLabel: 'Explore IT & Software',
       to: '/opportunities/software-it',
     },
@@ -200,7 +195,7 @@ export const officialServices = [
       keyPoints: [
         'Professional reception, meeting & solution-demo lounge setup',
         'Local business development & coordination staff — no dev team required',
-        'Commercial terms finalised privately during franchise evaluation',
+        'Commercial packages tailored to your city and ambition',
       ],
       audience: 'Entrepreneurs, investors & regional IT business builders',
       ctaLabel: 'Explore IT & Software Franchise',
@@ -252,9 +247,9 @@ export const officialServices = [
   },
   {
     order: 5,
-    id: 'artificial-intelligence',
-    slug: 'ai-automation',
-    name: 'Artificial Intelligence',
+    id: 'ai-blockchain-web3',
+    slug: 'ai-blockchain-web3',
+    name: 'AI, Blockchain & Web3.0 Solutions',
     status: 'Under Development',
     isUpcoming: true,
     accentHex: '#8E7CE6',
@@ -263,34 +258,34 @@ export const officialServices = [
     image: assetRegistry.aiAutomation,
     highlights: [
       'AI Bots, Intelligent Assistants & AI Employees',
-      'AI Voice Assistants & Receptionists',
-      'AI Sales, Support & Multi-Agent Systems',
-      'AI CRM & Business Intelligence Solutions',
+      'AI Voice Assistants, Receptionists & Multi-Agent Systems',
+      'Blockchain Apps, Smart Contracts & DApps',
+      'Web 3.0, Digital Identity & Enterprise Ledger Solutions',
     ],
-    note: 'Standalone AI Solutions division is under development. Practical AI workflow automations remain available today under IT & Software.',
+    note: 'Consolidated division under development. Practical AI workflow automations remain available today under IT & Software.',
     home: {
       summary:
-        'Standalone Artificial Intelligence division planned for AI bots, AI employees, voice assistants, receptionists, multi-agent systems, and intelligent business decision tools.',
+        'Consolidated future division combining standalone Artificial Intelligence solutions (AI bots, AI employees, voice assistants, multi-agent BI) with Blockchain & Web3.0 capabilities (smart contracts, DApps, verifiable digital identity, and enterprise ledgers).',
       ctaLabel: 'Register Early Interest',
-      to: '/consultation?interest=artificial-intelligence',
+      to: '/consultation?interest=ai-blockchain-web3',
     },
     referral: {
       summary:
-        'Register early interest for standalone AI Solutions referrals while introducing practical workflow automation requirements today under IT & Software.',
+        'Register early interest for future AI, Blockchain & Web3.0 Solutions referrals while introducing live workflow automation needs today under IT & Software.',
       ctaLabel: 'Register Interest',
-      to: '/consultation?model=referral&interest=artificial-intelligence',
+      to: '/consultation?model=referral&interest=ai-blockchain-web3',
     },
     authorized: {
       summary:
-        'Stay informed ahead of launch for consultative Authorized Partner opportunities across standalone AI bots, voice assistants, and multi-agent solutions.',
+        'Stay informed ahead of launch for consultative Authorized Partner opportunities spanning AI bots, multi-agent intelligence, smart contracts, and enterprise Web 3.0 systems.',
       ctaLabel: 'Register Interest',
-      to: '/consultation?model=authorized&interest=artificial-intelligence',
+      to: '/consultation?model=authorized&interest=ai-blockchain-web3',
     },
     franchise: {
       summary:
-        'Standalone AI Franchise opportunities are not open yet. Register early interest for launch briefings when official evaluation begins.',
+        'Future AI, Blockchain & Web3.0 Solutions franchise opportunities are under development and not open yet. Register early interest for launch briefings.',
       ctaLabel: 'Register Interest',
-      to: '/consultation?model=franchise&interest=artificial-intelligence',
+      to: '/consultation?model=franchise&interest=ai-blockchain-web3',
     },
   },
   {
@@ -333,48 +328,6 @@ export const officialServices = [
         'Future IoT, Embedded & Robotics establishment opportunities remain under internal development. Register early interest for roadmap updates.',
       ctaLabel: 'Register Interest',
       to: '/consultation?model=franchise&interest=iot-robotics',
-    },
-  },
-  {
-    order: 7,
-    id: 'blockchain-web3',
-    slug: 'blockchain-web3',
-    name: 'Blockchain & Web 3.0',
-    status: 'Under Development',
-    isUpcoming: true,
-    accentHex: '#9A84C8',
-    darkAccentHex: '#CFC0F0',
-    surfaceClass: 'bg-[#161326]',
-    image: assetRegistry.blockchainWeb3,
-    highlights: [
-      'Blockchain & Web 3.0 Application Development',
-      'Smart Contracts & Decentralized Apps (DApps)',
-      'Blockchain Integrations & Digital Identity',
-      'Enterprise Distributed Ledger Solutions',
-    ],
-    home: {
-      summary:
-        'Enterprise distributed ledger, verifiable digital identity, smart contract, and Web 3.0 application capabilities designed to integrate with business software.',
-      ctaLabel: 'Register Early Interest',
-      to: '/consultation?interest=blockchain-web3',
-    },
-    referral: {
-      summary:
-        'Register early interest for future Blockchain & Web 3.0 referral opportunities serving enterprises exploring verifiable records and digital identity.',
-      ctaLabel: 'Register Interest',
-      to: '/consultation?model=referral&interest=blockchain-web3',
-    },
-    authorized: {
-      summary:
-        'Register early interest to collaborate on future enterprise Blockchain, smart contract, and Web 3.0 engagements once approved for launch.',
-      ctaLabel: 'Register Interest',
-      to: '/consultation?model=authorized&interest=blockchain-web3',
-    },
-    franchise: {
-      summary:
-        'Future Blockchain & Web 3.0 franchise opportunities are under development and not yet open. Register early interest for future launch notices.',
-      ctaLabel: 'Register Interest',
-      to: '/consultation?model=franchise&interest=blockchain-web3',
     },
   },
 ];

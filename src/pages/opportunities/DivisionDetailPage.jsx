@@ -16,7 +16,6 @@ import {
   divisionBySlug,
   websiteTypes,
   softwareServiceGroups,
-  ownedSoftwareProducts,
   educationCourseCategories,
   digitalMarketingCoreServices,
   technologyPartnersNote,
@@ -26,9 +25,10 @@ import { catalogueItems } from '../../data/catalogueData';
 export default function DivisionDetailPage({ slug }) {
   const division = divisionBySlug[slug];
   const offerings = catalogueItems.filter((c) => c.divisionId === slug);
+  const isSimpleServiceExplore = ['education-training', 'digital-marketing', 'software-it'].includes(slug);
 
   useDocumentMeta({
-    title: `${division.name} Opportunities`,
+    title: isSimpleServiceExplore ? `${division.name} Services` : `${division.name} Opportunities`,
     description: division.summary,
     path: division.to,
   });
@@ -77,13 +77,13 @@ export default function DivisionDetailPage({ slug }) {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <MagneticWrap>
-                  <Link to="/apply" className="btn-primary-champagne">
-                    <span>Explore Partnership</span>
+                  <Link to={isSimpleServiceExplore ? '/consultation' : '/apply'} className="btn-primary-champagne">
+                    <span>{isSimpleServiceExplore ? 'Book a Consultation' : 'Explore Partnership'}</span>
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </MagneticWrap>
-                <Link to="/consultation" className="btn-outline-light">
-                  Book Division Consultation
+                <Link to={isSimpleServiceExplore ? '/contact' : '/consultation'} className="btn-outline-light">
+                  {isSimpleServiceExplore ? 'Contact Us' : 'Book Division Consultation'}
                 </Link>
               </div>
             </div>
@@ -95,9 +95,9 @@ export default function DivisionDetailPage({ slug }) {
                 eyebrowTag={division.shortName}
                 metaChips={
                   division.id === 'education-training'
-                    ? ['53 Courses', '11 Categories']
+                    ? ['Courses', 'Internships']
                     : division.id === 'software-it'
-                    ? ['54 Solutions', '10 Web Types']
+                    ? ['IT Solutions', 'Web & Apps']
                     : division.id === 'ai-automation'
                     ? ['Workflows Available', 'Standalone Planned']
                     : ['SEO & Local', 'Multi-Channel Ads']
@@ -120,17 +120,23 @@ export default function DivisionDetailPage({ slug }) {
             />
           </div>
           <div className="lg:col-span-6">
-            <span className="eyebrow-label text-champagne-600">Business Value &amp; Fit</span>
+            <span className="eyebrow-label text-champagne-600">
+              {isSimpleServiceExplore ? 'Service Overview' : 'Business Value & Fit'}
+            </span>
             <h2 className="mt-3 font-display text-4xl font-semibold text-navy-950">
-              Why {division.shortName} Creates Strong Partner Momentum.
+              {isSimpleServiceExplore ? `What We Do in ${division.shortName}.` : `Why ${division.shortName} Creates Strong Partner Momentum.`}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-navy-900/75">
               {division.description}
             </p>
-            <p className="mt-4 rounded-sm border border-navy-950/10 bg-white p-4 text-sm font-medium text-navy-900">
-              {division.partnerValue}
-            </p>
-            <ModelBadges models={division.applicableModels} className="mt-6" />
+            {!isSimpleServiceExplore && (
+              <>
+                <p className="mt-4 rounded-sm border border-navy-950/10 bg-white p-4 text-sm font-medium text-navy-900">
+                  {division.partnerValue}
+                </p>
+                <ModelBadges models={division.applicableModels} className="mt-6" />
+              </>
+            )}
 
             {division.complianceNote && (
               <div className="mt-5 flex items-start gap-2.5 rounded-sm border border-amber-700/25 bg-amber-50 p-4 text-xs text-amber-950">
@@ -142,7 +148,8 @@ export default function DivisionDetailPage({ slug }) {
         </div>
       </section>
 
-      {/* Configurable Service Offerings */}
+      {/* Configurable Service Offerings (shown only for non-active/legacy divisions) */}
+      {!isSimpleServiceExplore && (
       <section className="bg-ivory-100 py-20">
         <div className="container-editorial">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -222,6 +229,7 @@ export default function DivisionDetailPage({ slug }) {
           </div>
         </div>
       </section>
+      )}
 
       {/* Division-Specific Verified Catalogues from lax360.in */}
       {slug === 'software-it' && (
@@ -230,14 +238,13 @@ export default function DivisionDetailPage({ slug }) {
             <div>
               <span className="eyebrow-label text-champagne-600">Complete Official Catalogue</span>
               <h2 className="mt-2 font-display text-4xl font-semibold text-navy-950">
-                40 Software &amp; IT Services Across 7 Groups
+                Software &amp; IT Service Categories
               </h2>
               <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
                 {softwareServiceGroups.map((g) => (
                   <div key={g.group} className="rounded-sm border border-navy-950/12 bg-white p-6">
                     <div className="flex items-center justify-between border-b border-navy-950/10 pb-2.5">
                       <h3 className="font-display text-xl font-semibold text-navy-950">{g.group}</h3>
-                      <span className="font-mono text-xs font-semibold text-champagne-600">{g.count}</span>
                     </div>
                     <ul className="mt-3 space-y-1.5 text-xs text-navy-900/80">
                       {g.items.map((it) => (
@@ -250,28 +257,13 @@ export default function DivisionDetailPage({ slug }) {
             </div>
 
             <div>
-              <span className="eyebrow-label text-champagne-600">Proprietary Portfolio</span>
+              <span className="eyebrow-label text-champagne-600">Websites &amp; Custom Solutions</span>
               <h2 className="mt-2 font-display text-3xl font-semibold text-navy-950">
-                11 Owned LAX360 Software Products
+                All Types of Websites, Web Apps &amp; Custom Products
               </h2>
-              <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {ownedSoftwareProducts.map((p) => (
-                  <div key={p.name} className="rounded-sm border border-navy-950/12 bg-white p-5">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-champagne-600">
-                      {p.category}
-                    </span>
-                    <div className="mt-1 font-display text-xl font-semibold text-navy-950">{p.name}</div>
-                    <p className="mt-1.5 text-xs leading-relaxed text-navy-900/70">{p.summary}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <span className="eyebrow-label text-champagne-600">Official Capabilities</span>
-              <h2 className="mt-2 font-display text-3xl font-semibold text-navy-950">
-                10 Website Development Types Available
-              </h2>
+              <p className="mt-2 max-w-2xl text-sm text-navy-900/70">
+                Mobile applications, custom software, scalable web applications, and custom-built digital products alongside every modern website format:
+              </p>
               <div className="mt-5 flex flex-wrap gap-2.5">
                 {websiteTypes.map((wt) => (
                   <span
@@ -309,7 +301,7 @@ export default function DivisionDetailPage({ slug }) {
           <div className="container-editorial">
             <span className="eyebrow-label text-burgundy-900">Official Core Services</span>
             <h2 className="mt-2 font-display text-4xl font-semibold text-navy-950">
-              5 Core Digital Marketing Pillars
+              Core Digital Marketing Pillars
             </h2>
             <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
               {digitalMarketingCoreServices.map((dm) => (
@@ -333,7 +325,7 @@ export default function DivisionDetailPage({ slug }) {
           <div className="container-editorial">
             <span className="eyebrow-label text-emerald-900">Verified Official Syllabus (lax360.in)</span>
             <h2 className="mt-2 font-display text-4xl font-semibold text-navy-950">
-              53 Certification Courses Across 11 Categories
+              Certification Courses &amp; Training Tracks
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-navy-900/70">
               Authorization is a company-issued partnership and does not imply government, university,
@@ -346,9 +338,6 @@ export default function DivisionDetailPage({ slug }) {
                     <h3 className="font-display text-2xl font-semibold text-navy-950">
                       {group.category}
                     </h3>
-                    <span className="font-mono text-[11px] font-semibold text-emerald-800">
-                      {group.courses.length}
-                    </span>
                   </div>
                   <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-navy-900/80">
                     {group.courses.map((course) => (

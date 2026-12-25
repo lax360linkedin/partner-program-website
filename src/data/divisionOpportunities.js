@@ -17,11 +17,11 @@ export const divisionOpportunities = [
     availability: '',
     eyebrow: 'Referral Partner · Service Division',
     overview:
-      'Introduce founders, clinic owners, retailers, manufacturers, or operations leaders who need websites, custom software, mobile apps, ERP/CRM systems, or owned LAX360 products. You simply connect a genuine buyer with consent — LAX360 handles every technical call, demonstration, quotation, and project delivery.',
+      'Introduce founders, clinic owners, retailers, manufacturers, or operations leaders who need mobile applications, custom software, web applications, websites (static, dynamic, e-commerce, 3D animated), or custom digital products. You simply connect a genuine buyer with consent — LAX360 handles every technical call, demonstration, quotation, and project delivery.',
     offerings: [
-      '11 Owned Products: Clinic Management, Smart Billing & POS, Inventory, Business CRM, HR, Learning Platform, Bookings, Project Management, Field Operations & API Hub',
-      '40 IT Services across Build, Run the Business, Headless SaaS/APIs (12 APIs), Mobile/Business Apps (6 types) & Maintenance',
-      '10 Website Types: Static, Dynamic, Corporate, E-commerce, Portfolio, Landing, CMS, AI-Powered, Interactive & 3D Animated',
+      'Mobile Applications (Android, iOS & Cross-Platform) and Custom Software Development',
+      'Web Applications, Custom Digital Products, Headless SaaS & APIs',
+      'All Website Types: Static, Dynamic, Corporate, E-commerce, Portfolio, Landing, CMS, AI-Powered, Interactive & 3D Animated',
     ],
     whatItInvolves:
       'Listening for everyday software friction in your personal or professional network — outdated websites, manual GST billing, missed CRM follow-ups, or clinics running on paper — and submitting a verified, consent-based introduction.',
@@ -77,7 +77,7 @@ export const divisionOpportunities = [
     overview:
       'Refer teams losing hours every week to repetitive WhatsApp replies, email triage, manual CRM data entry, and disconnected tools. Our 8 AI Workflow Automation & Integration services are active today under Software & IT Services — while our separate 12-service AI Solutions division is Coming Soon for early interest.',
     offerings: [
-      'Active Today (8 Services): n8n Workflow Automation, Business Process Automation, WhatsApp Automation, Email Automation, CRM Automation, AI Agent Workflows, Third-Party App Integration & Webhook Integration',
+      'Active Today: n8n Workflow Automation, Business Process Automation, WhatsApp Automation, Email Automation, CRM Automation, AI Agent Workflows, Third-Party App Integration & Webhook Integration',
       'Coming Soon (Register Interest): AI Bots, AI Employees, AI Voice Assistants, AI Receptionists, AI Sales/Support Agents, Multi-Agent Systems & AI BI',
     ],
     whatItInvolves:
@@ -130,11 +130,11 @@ export const divisionOpportunities = [
     title: 'Education & Training — Referral Partner',
     shortTitle: 'Education Referral',
     availability: '',
-    eyebrow: 'Referral Partner · 5 Sub-Models · 53 Courses',
+    eyebrow: 'Referral Partner · 5 Sub-Models · Courses',
     overview:
-      'Connect students, fresh graduates, working professionals, colleges, polytechnics, and corporate L&D teams with LAX360’s 53 IT certification courses, internships, academic projects, workshops, and CADPOINT authorized education programmes. Available across 5 official referral tracks including Student Ambassador.',
+      'Connect students, fresh graduates, working professionals, colleges, polytechnics, and corporate L&D teams with LAX360’s IT certification courses, internships, academic projects, workshops, and CADPOINT authorized education programmes. Available across 5 official referral tracks including Student Ambassador.',
     offerings: [
-      '53 Certification Courses across 11 Categories (Programming, Web, Database, Full Stack with AI, Testing, Cloud, DevOps, Data Science/ML, Cyber Security, Digital Marketing & Frameworks)',
+      'Certification Courses (Programming, Web, Database, Full Stack with AI, Testing, Cloud, DevOps, Data Science/ML, Cyber Security, Digital Marketing & Frameworks)',
       '15-day, 30-day & Long-Term Internships across AI, Python, Full Stack, Data Analytics, ML, Cyber Security, Digital Marketing, UI/UX, CAD, Electrical & PLC/SCADA',
       'Final-Year/Mini/Major Academic Projects, Workshops, Seminars, FDPs & Corporate Training',
     ],
@@ -171,7 +171,7 @@ export const divisionOpportunities = [
       'Important note from lax360.in FAQ Q18: Fee applicability for Education Referral Partners is confirmed in the approved partnership policy — do not assume it is free until confirmed.',
     earningOpportunity:
       'Approved commission per eligible verified enrolment or institutional cohort under the signed Education Referral policy; no income, admission, or placement is guaranteed.',
-    trainingSupport: 'Catalogue orientation across all 11 course categories and compliant counselling language guide.',
+    trainingSupport: 'Catalogue orientation across all course categories and compliant counselling language guide.',
     techMarketingSupport: 'Approved course outline cards, WhatsApp/social sharing creatives, and referral tracking (where enabled).',
     eligibility: 'Students (18+ / Student Ambassador), educators, counsellors, alumni, freelancers, colleges, and organizations.',
     onboardingProcess: 'Submit enquiry → Confirm track & policy fee rules → Verification → Receive sharing kit → Begin referring.',
@@ -255,8 +255,8 @@ export const divisionOpportunities = [
     overview:
       'Actively build a B2B technology sales practice alongside LAX360 — without hiring developers or operating a delivery centre. Prospect SMEs, clinics, factories, and startups; coordinate live product demos and requirement discovery; and collaborate with LAX360 solution architects to close high-value engagements.',
     offerings: [
-      'All 11 Owned LAX360 Software Products (CRM, HR, Clinic, Billing & POS, Inventory, LMS, Bookings, Project Mgmt, Field Ops, API Hub, Workflow Automation)',
-      'All 40 IT Services across Build (8), ERP/CRM (1), Platforms & Integration (3), Advice & Support (2), Headless SaaS & APIs (12), AI Workflows (8) & Mobile Apps (6)',
+      'Mobile Applications, Custom Software & Web Application Development',
+      'All Website Types (Static, Dynamic, E-Commerce, 3D Animated), Custom Products, APIs & AI Workflows',
       'Technology Integration Ecosystem (Zoho, Marg ERP, OpenAI — integration does not imply reseller authorization)',
     ],
     whatItInvolves:
@@ -283,16 +283,16 @@ export const divisionOpportunities = [
       'Marketing kit enablement, technical pre-sales support, and monthly commission settlement.',
     ],
     businessDevelopment:
-      'Pair quick-entry websites or Smart Billing/POS systems with long-term CRM, ERP, mobile app, and IT maintenance retainers.',
+      'Pair quick-entry websites or web applications with long-term custom software, mobile app, and IT maintenance retainers.',
     customerAcquisition:
       'Chamber of commerce meetings, LinkedIn B2B outreach, industry expos, warm SME referrals, and clinic/retail walk-ins.',
     salesDeliveryProcess:
       'Prospect → Lead Reg → Demo & Discovery → Official Quote → Contract & Direct Billing → Centralized Delivery → Retainer & Settlement.',
     investmentRequirement:
-      'Official lax360.in overview and IT Authorized Partner pages state registration is free with no independent delivery centre required.',
+      '₹50,000 Authorized Partner package (registration, product/pre-sales training, branding & portal tools) with no independent delivery centre required.',
     earningOpportunity:
       'Deal-level commission per approved product, service, and signed agreement (no fixed percentage promised publicly). Monthly bank/UPI settlement, no minimum payout, proportional milestone credits.',
-    trainingSupport: 'Product walkthroughs across all 11 owned apps, discovery call playbooks, and solution-scoping briefings.',
+    trainingSupport: 'Service capability walkthroughs across web, mobile, custom software, and workflow automations, plus discovery call playbooks.',
     techMarketingSupport: 'Brand kit, brochures, demo coordination, IT Authorized Portal workspace (where ready) & direct pre-sales engineers.',
     eligibility: 'Entrepreneurs, IT consultants, freelancers scaling into sales, marketing agencies, software resellers, and B2B sales leaders.',
     onboardingProcess: '8-step journey: Explore → Select IT → Apply → Consultation → Verification → Agreement → Approval → Onboarding & Portal.',
@@ -313,7 +313,7 @@ export const divisionOpportunities = [
     overview:
       'Lead consultative automation sales today using LAX360’s 8 live AI Workflow Automation & Integration services (n8n, WhatsApp, email, CRM, webhooks). Build executive relationships now so you are positioned early when our standalone 12-service AI Solutions division officially opens.',
     offerings: [
-      'Active Today (8 Services): n8n Workflow Automation, Business Process Automation, WhatsApp Automation, Email Automation, CRM Automation, AI Agent Workflows, Third-Party App Integration & Webhook Integration',
+      'Active Today: n8n Workflow Automation, Business Process Automation, WhatsApp Automation, Email Automation, CRM Automation, AI Agent Workflows, Third-Party App Integration & Webhook Integration',
       'Coming Soon (Register Early Interest): AI Bots, AI Employees, AI Voice Assistants, AI Receptionists, AI Sales/Support Agents, Multi-Agent Systems & AI BI',
     ],
     whatItInvolves:
@@ -346,7 +346,7 @@ export const divisionOpportunities = [
     salesDeliveryProcess:
       'Audit Invitation → Bottleneck Brief → Technical Review → Official Proposal → Build & Validation → Handover → Settlement.',
     investmentRequirement:
-      'Free registration under official general/IT partner model; no technical server or office setup needed.',
+      '₹50,000 Authorized Partner package covering onboarding, training, branding, and sales tools; no technical server or office setup needed.',
     earningOpportunity:
       'Commission applies strictly to active converted workflow automation engagements under approved commercial terms.',
     trainingSupport: 'Executive discovery scripts and live workflow case walkthroughs.',
@@ -365,12 +365,12 @@ export const divisionOpportunities = [
     title: 'Education & Training — Authorized Partner',
     shortTitle: 'Education Authorized',
     availability: '',
-    eyebrow: 'Authorized Partner · Models A–E · 53 Courses',
+    eyebrow: 'Authorized Partner · Models A–E · Courses',
     overview:
       'Partner formally with LAX360 Education across 5 official Authorized tracks — Academic Institutional, Authorized Training, Corporate Training, Technology & Industry, or Authorized Education Business Partner. Drive institutional tie-ups, cohort admissions, internships, workshops, and CADPOINT-aligned training.',
     offerings: [
       '5 Authorized Education Tracks (Models A–E): Academic Institutional, Authorized Training Centre, Corporate Training, Technology & Industry, Authorized Education Business Partner',
-      '53 Certification Courses (11 Categories), 15/30-day & Long-Term Internships, Academic Projects, Workshops, Seminars, FDPs & Corporate Training',
+      'Certification Courses, 15/30-day & Long-Term Internships, Academic Projects, Workshops, Seminars, FDPs & Corporate Training',
       'Authorized CADPOINT training programmes (available today under Education & Training)',
     ],
     whatItInvolves:
@@ -393,7 +393,7 @@ export const divisionOpportunities = [
       'Never guarantee employment/placements or collect unauthorized fees.',
     ],
     lax360Responsibilities: [
-      'Approved syllabus framework across 53 courses, faculty/staff orientation, and completion records.',
+      'Approved syllabus framework across courses, faculty/staff orientation, and completion records.',
       'Trainer assignment for workshops/corporate cohorts and Education CRM access (where ready).',
       'Direct commercial contracting and approved partner settlements.',
     ],
@@ -404,7 +404,7 @@ export const divisionOpportunities = [
     salesDeliveryProcess:
       'Institution Meeting → Syllabus Match → Schedule & Approval → Cohort Delivery → Records & Settlement.',
     investmentRequirement:
-      'No premises needed for Models A/C/D/E outreach partners; Model B training centres use existing approved classrooms. Commercial terms are communicated directly upon approval.',
+      '₹50,000 Authorized Partner package (registration, academic onboarding, campus collateral & portal tools); no new premises needed for outreach partners.',
     earningOpportunity:
       'Commercial and revenue-sharing terms are issued directly to the concerned partner under executed agreement (never published publicly).',
     trainingSupport: 'Staff/faculty orientation, syllabus library briefings, and Education CRM onboarding (where ready).',
@@ -445,7 +445,7 @@ export const divisionOpportunities = [
     targetCustomers: ['Healthcare clinics & hospitals', 'Retail & showroom chains', 'Education institutes', 'Real estate & hospitality groups'],
     industries: ['Retail', 'Healthcare', 'Education', 'Real Estate', 'Consumer Brands'],
     marketOpportunity:
-      'Digital marketing builds natural recurring monthly relationships and opens warm cross-sell pathways into Website Development, Smart Billing, CRM, and WhatsApp Automation.',
+      'Digital marketing builds natural recurring monthly relationships and opens warm cross-sell pathways into Website Development, Web Applications, Custom Software, and WhatsApp Automation.',
     partnerResponsibilities: [
       'Coordinate client intake, creative feedback, and monthly review scheduling.',
       'Never promise guaranteed rankings, lead volumes, or campaign ROI.',
@@ -463,7 +463,7 @@ export const divisionOpportunities = [
     salesDeliveryProcess:
       'Lead Audit → Strategy Call → Quote → Creative Intake → Campaign Launch → Monthly Analytics → Settlement.',
     investmentRequirement:
-      'No agency office, designers, or ad software licenses required; terms confirmed during consultation.',
+      '₹50,000 Authorized Partner package covering registration, audit training, brand kit & CRM tools; no agency office or in-house designers required.',
     earningOpportunity:
       'Agreement-governed commission excluding GST and third-party ad spend paid directly to ad platforms.',
     trainingSupport: 'Campaign discovery checklist and non-guaranteed reporting presentation training.',
@@ -490,8 +490,8 @@ export const divisionOpportunities = [
     overview:
       'Establish a branded local LAX360 IT & Software business hub serving regional SMEs, clinics, factories, and startups — WITHOUT hiring a full local engineering team. Under the proposed centralized delivery model, your centre focuses on local consulting, demos, and relationships while LAX360’s central engineers execute complex builds.',
     offerings: [
-      'Full Portfolio: 40 IT Services across 7 groups (Custom Software, 10 Web Types, Mobile Apps, ERP/CRM, 12 Headless SaaS APIs, 8 AI Workflows & Maintenance)',
-      '11 Owned LAX360 Software Products (Clinic, Smart Billing & POS, Inventory, CRM, HR, LMS, Bookings, Project Mgmt, Field Ops, API Hub, Workflow Automation)',
+      'Full IT Service Portfolio: Mobile Applications, Custom Software, Web Applications & Custom Products',
+      'All Website Types (Static, Dynamic, E-Commerce, 3D Animated), Headless SaaS APIs, AI Workflows & Maintenance',
     ],
     whatItInvolves:
       'Running a professional territory consultation office equipped with demo displays, reception/meeting lounge, and business development & coordination staff operating under LAX360 standards.',
@@ -593,10 +593,10 @@ export const divisionOpportunities = [
     availability: '',
     eyebrow: 'Franchise · Basic · Standard · Premium',
     overview:
-      'Establish and operate an approved LAX360 Education & Skill Development Centre offering 53 IT certification courses across 11 categories, internships, academic projects, workshops, and career skill development — supported by faculty training, branding kit, and Education CRM tools (where ready).',
+      'Establish and operate an approved LAX360 Education & Skill Development Centre offering IT certification courses, internships, academic projects, workshops, and career skill development — supported by faculty training, branding kit, and Education CRM tools (where ready).',
     offerings: [
       '3 Unpriced Package Tiers (lax360.in): Basic Franchise (Starter Centre), Standard Franchise (Professional Centre), Premium Franchise (Advanced Training Centre)',
-      '53 Certification Courses (11 Categories), Full Stack with AI, Cloud, DevOps, Cyber Security, Data Science/ML & Digital Marketing',
+      'Certification Courses, Full Stack with AI, Cloud, DevOps, Cyber Security, Data Science/ML & Digital Marketing',
       '15/30-day & Long-Term Internships, Academic Projects, Workshops, Seminars & Corporate Upskilling',
     ],
     whatItInvolves:
@@ -618,7 +618,7 @@ export const divisionOpportunities = [
       'Never misrepresent the centre as a government or university authority, and never guarantee jobs.',
     ],
     lax360Responsibilities: [
-      'Curriculum across 53 courses, faculty/staff orientation, and 24-document Education kit.',
+      'Curriculum across courses, faculty/staff orientation, and 24-document Education kit.',
       'Approved branding/signage standards, Education CRM (where ready) & non-guaranteed placement guidance.',
       'Ongoing academic & operational advisory.',
     ],

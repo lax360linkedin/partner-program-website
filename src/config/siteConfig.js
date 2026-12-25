@@ -181,9 +181,9 @@ export const siteConfig = {
           {
             label: 'Education & Training',
             to: '/opportunities/education-training',
-            badge: '53 Courses',
+            badge: 'Courses',
             description:
-              '53 certification courses across 11 categories, internships, workshops, academic projects, college & corporate training.',
+              'Certification courses, internships, workshops, academic projects, college & corporate training.',
           },
           {
             label: 'Digital Marketing',
@@ -221,9 +221,8 @@ export const siteConfig = {
           { label: 'Digital Marketing', to: '/opportunities/digital-marketing' },
           { label: 'IT & Software', to: '/opportunities/software-it' },
           { label: 'CAD Designing & Training', to: '/opportunities#official-services' },
-          { label: 'Artificial Intelligence', to: '/opportunities#official-services' },
+          { label: 'AI, Blockchain & Web3.0 Solutions', to: '/opportunities#official-services' },
           { label: 'IoT, Embedded & Robotics', to: '/opportunities#official-services' },
-          { label: 'Blockchain & Web 3.0', to: '/opportunities#official-services' },
         ],
       },
       {
@@ -246,6 +245,7 @@ export const siteConfig = {
           { label: 'Contact & Enquiry', to: '/contact' },
           { label: 'Partner Portal Login', to: 'https://partnerportal.lax360.in/', external: true },
           { label: 'LAX360 Corporate Site', to: 'https://lax360.in/', external: true },
+          { label: 'Admin Console', to: '/admin' },
         ],
       },
     ],

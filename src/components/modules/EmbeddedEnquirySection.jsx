@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, Mail, Phone, MapPin, MessageCircle, ArrowRight, ShieldAlert } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 import { businessDivisions } from '../../data/businessDivisions';
+import { useSiteData } from '../../context/SiteDataContext';
 
 /**
  * Embedded Dark 2-Column Consultation / Enquiry Module (`#enquire`).
@@ -17,6 +18,7 @@ export function EmbeddedEnquirySection({
   ctaLabel = 'Request Consultation',
   accentHex = '#D4B475',
 }) {
+  const { addEnquiry } = useSiteData();
   const [form, setForm] = useState({
     fullName: '',
     phone: '',
@@ -41,6 +43,17 @@ export function EmbeddedEnquirySection({
       setErrors(errs);
       return;
     }
+    addEnquiry({
+      fullName: form.fullName,
+      phone: form.phone,
+      email: form.email,
+      city: form.city,
+      model: form.model,
+      division: form.division,
+      occupation: form.occupation,
+      notes: form.notes,
+      source: 'Embedded Enquiry',
+    });
     setSubmitted(true);
   };
 

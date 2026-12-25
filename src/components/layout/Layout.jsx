@@ -22,6 +22,14 @@ export function Layout({ children }) {
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [pathname, hash]);
 
+  if (pathname.startsWith('/admin')) {
+    return (
+      <main id="main-content" className="min-h-screen">
+        {children}
+      </main>
+    );
+  }
+
   return (
     <div className="flex min-h-screen flex-col bg-ivory-50 text-navy-950">
       <a

@@ -11,7 +11,7 @@ export default function OpportunitiesOverviewPage() {
   useDocumentMeta({
     title: 'Service Opportunities Overview',
     description:
-      'Explore the seven official LAX360 service categories: Education, Digital Marketing, and IT & Software, plus CAD Designing & Training, Artificial Intelligence, IoT, Embedded & Robotics, and Blockchain & Web 3.0 (under development).',
+      'Explore the six official LAX360 service categories: Education, Digital Marketing, and IT & Software, plus CAD Designing & Training, AI, Blockchain & Web3.0 Solutions, and IoT, Embedded & Robotics (under development).',
     path: '/opportunities',
   });
 
@@ -24,11 +24,11 @@ export default function OpportunitiesOverviewPage() {
           <div className="mt-5 max-w-3xl">
             <span className="eyebrow-label text-champagne-300">Official Service Portfolio</span>
             <h1 className="mt-4 font-display text-5xl font-semibold leading-tight sm:text-6xl">
-              Seven Service Categories. One Business Ecosystem.
+              Six Service Categories. One Business Ecosystem.
             </h1>
             <p className="mt-5 text-base leading-relaxed text-ivory-200/80">
-              Every LAX360 partnership and franchise opportunity is structured under seven clear
-              service categories — three open today and four upcoming divisions currently under
+              Every LAX360 partnership and franchise opportunity is structured under six clear
+              service categories — three open today and three upcoming divisions currently under
               development.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
@@ -53,7 +53,7 @@ export default function OpportunitiesOverviewPage() {
         defaultModel="authorized"
         eyebrow="Opportunity Consultation"
         heading="Explore the Right Service Pathway With Us."
-        description="Speak with our team to understand eligibility, partnership options, and launch timelines across all seven service categories."
+        description="Speak with our team to understand eligibility, partnership options, and launch timelines across all six service categories."
       />
     </div>
   );

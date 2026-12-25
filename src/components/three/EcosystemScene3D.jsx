@@ -6,7 +6,7 @@ import { StudioLighting, ArchitecturalShadow, GentleDrift } from './StudioRig';
 
 /**
  * Home Page: Architectural Brass & Slate Ecosystem Pavilion Table.
- * Seven physically distinct miniature architectural monuments connected by inlaid brass pathways —
+ * Six architectural monuments connected by inlaid brass pathways —
  * replacing all generic floating geometric shapes.
  */
 const PAVILIONS = [
@@ -17,7 +17,7 @@ const PAVILIONS = [
   // Outer Ring: 4 Business Divisions
   { id: 'software-it', label: 'Software & IT', sub: 'Division', x: -2.95, z: -0.95, color: '#5CA0F2', to: '/opportunities/software-it', type: 'blades' },
   { id: 'ai-automation', label: 'AI & Automation', sub: 'Workflows', x: 2.95, z: -0.95, color: '#9480F5', to: '/opportunities/ai-automation', type: 'prism' },
-  { id: 'education-training', label: 'Education', sub: '53 Courses', x: -2.1, z: 2.45, color: '#5BB696', to: '/opportunities/education-training', type: 'steps' },
+  { id: 'education-training', label: 'Education', sub: 'Courses', x: -2.1, z: 2.45, color: '#5BB696', to: '/opportunities/education-training', type: 'steps' },
   { id: 'digital-marketing', label: 'Marketing', sub: 'Division', x: 2.1, z: 2.45, color: '#E0824E', to: '/opportunities/digital-marketing', type: 'louvers' },
 ];
 

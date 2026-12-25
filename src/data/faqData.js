@@ -15,7 +15,7 @@ export const faqItems = [
     category: 'General',
     question: 'What is the LAX360 Partner & Franchise Program?',
     answer:
-      'It is the dedicated business opportunity ecosystem operated by LAX360 Pvt Ltd, bringing together Authorized Partner, Referral Partner, and Franchise evaluation pathways across IT & Software Solutions, Education & Training (53 courses), Digital Marketing, and available AI Workflow Automations.',
+      'It is the dedicated business opportunity ecosystem operated by LAX360 Pvt Ltd, bringing together Authorized Partner, Referral Partner, and Franchise evaluation pathways across IT & Software Solutions, Education & Training (Courses), Digital Marketing, and available AI Workflow Automations.',
   },
   {
     id: 'g-2',

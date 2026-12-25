@@ -8,7 +8,7 @@ export const serviceCalculatorProfiles = [
     id: 'education',
     name: 'Education',
     isUpcoming: false,
-    shortNote: '53 certification courses, internships, academic projects, workshops & corporate training.',
+    shortNote: 'Certification courses, internships, academic projects, workshops & corporate training.',
     referral: {
       commissionNote:
         'Commission depends on the approved course, cohort, or institutional enrolment under the signed Education Referral policy.',
@@ -24,7 +24,7 @@ export const serviceCalculatorProfiles = [
       setupNote:
         'Outreach tracks (Models A, C, D, E) require no classrooms; Authorized Training Partners (Model B) use existing approved classrooms.',
       supportNote:
-        'Approved syllabi across 53 courses, faculty orientation, campus presentation decks & Education CRM access (where enabled).',
+        'Approved syllabi across courses, faculty orientation, campus presentation decks & Education CRM access (where enabled).',
       typicalBuyer: 'Colleges, universities, polytechnics, institutes & corporate L&D departments',
     },
     franchise: {
@@ -141,31 +141,37 @@ export const serviceCalculatorProfiles = [
     },
   },
   {
-    id: 'artificial-intelligence',
-    name: 'Artificial Intelligence',
+    id: 'ai-blockchain-web3',
+    name: 'AI, Blockchain & Web3.0 Solutions',
     isUpcoming: true,
-    shortNote: 'Upcoming standalone AI division for AI bots, AI employees, voice assistants & multi-agent systems.',
+    shortNote:
+      'Upcoming consolidated division for AI bots, voice assistants, multi-agent systems, smart contracts, DApps, and enterprise ledgers.',
     referral: {
-      commissionNote: 'Under development — live AI workflow automations are available today under IT & Software.',
-      joiningNote: 'Register early interest for standalone AI announcements.',
-      processNote: 'Share upcoming enterprise AI enquiries while directing live automation needs to IT & Software.',
-      typicalBuyer: 'SMEs, customer support desks & operations teams',
+      commissionNote:
+        'Under development — live AI workflow automations are available today under IT & Software.',
+      joiningNote: 'Register early interest for AI, Blockchain & Web3.0 announcements.',
+      processNote:
+        'Share upcoming enterprise AI or Web3.0 enquiries while directing live automation needs to IT & Software.',
+      typicalBuyer: 'SMEs, customer support desks, enterprises & supply-chain organizations',
     },
     authorized: {
-      earningNote: 'Under development — standalone AI commission schedules will open upon launch.',
-      setupNote: 'Consultative partners can already collaborate on live workflow integrations via IT & Software.',
+      earningNote:
+        'Under development — authorized partner structures will open upon division launch.',
+      setupNote:
+        'Consultative partners can already collaborate on live workflow integrations via IT & Software.',
       supportNote: 'Roadmap updates provided ahead of commercial availability.',
-      typicalBuyer: 'Operations leaders, real estate, healthcare & B2B service firms',
+      typicalBuyer: 'Operations leaders, enterprise IT teams & digital platform builders',
     },
     franchise: {
       setupRequirements: [
-        'Standalone AI franchise specifications finalized prior to launch',
+        'AI & enterprise Web3.0 consultation specifications finalized prior to launch',
         'Consultation & demo lounge concept',
-        'Centralized AI engineering collaboration model',
+        'Centralized specialist delivery structure',
       ],
       staffingSummary: 'To be confirmed upon official division launch.',
-      revenueStreams: 'Future standalone AI bots, voice, reception & enterprise intelligence solutions.',
-      complianceNote: 'Under development — standalone AI franchise is not open for signing yet.',
+      revenueStreams:
+        'Future standalone AI bots, voice/reception systems, smart contracts & enterprise ledger solutions.',
+      complianceNote: 'Under development — not open for signing yet.',
     },
   },
   {
@@ -193,33 +199,6 @@ export const serviceCalculatorProfiles = [
       ],
       staffingSummary: 'To be confirmed upon official division launch.',
       revenueStreams: 'Future IoT telemetry, embedded development & industrial automation engagements.',
-      complianceNote: 'Under development — use this calculator solely for early planning.',
-    },
-  },
-  {
-    id: 'blockchain-web3',
-    name: 'Blockchain & Web 3.0',
-    isUpcoming: true,
-    shortNote: 'Upcoming division for distributed ledgers, smart contracts, DApps & digital identity.',
-    referral: {
-      commissionNote: 'Under development — commercial referral terms announced at launch.',
-      joiningNote: 'Register early interest for future enterprise ledger introductions.',
-      processNote: 'Suitable for networks engaging enterprise technology and supply-chain teams.',
-      typicalBuyer: 'Enterprises, digital platforms & supply-chain organizations',
-    },
-    authorized: {
-      earningNote: 'Under development — authorized partner structures released at launch.',
-      setupNote: 'Early-interest registration open for enterprise consultants.',
-      supportNote: 'Priority announcements ahead of official launch.',
-      typicalBuyer: 'Enterprise IT leaders & verifiable-record platform builders',
-    },
-    franchise: {
-      setupRequirements: [
-        'Enterprise consultation & briefing space finalized at launch',
-        'Centralized specialist delivery structure',
-      ],
-      staffingSummary: 'To be confirmed upon official division launch.',
-      revenueStreams: 'Future enterprise blockchain, smart contract & Web 3.0 solutions.',
       complianceNote: 'Under development — use this calculator solely for early planning.',
     },
   },
@@ -284,10 +263,10 @@ export const authorizedCalculatorConfig = {
   description:
     'Build your business opportunities with LAX360 through customer acquisition, sales coordination, business development, and professional technology solutions.',
   investmentParticulars: [
-    { label: 'Partner registration', amount: 15000, value: '₹15,000' },
-    { label: 'Training and onboarding', amount: 10000, value: '₹10,000' },
-    { label: 'Marketing and branding setup', amount: 15000, value: '₹15,000' },
-    { label: 'Business tools and resources', amount: 10000, value: '₹10,000' },
+    { label: 'Authorized Partner fee', amount: 50000, value: '₹50,000' },
+    { label: 'Training and onboarding', amount: 0, value: 'Included' },
+    { label: 'Marketing and branding setup', amount: 0, value: 'Included' },
+    { label: 'Business tools and resources', amount: 0, value: 'Included' },
   ],
   totalEstimatedInvestment: 50000,
   defaultInputs: {
@@ -337,12 +316,10 @@ export const franchisePackages = [
     summary:
       'Designed for focused territory entry with lean premises and core local operations.',
     packageItems: [
-      { label: 'Franchise fee (Provisional)', amount: 150000, value: '₹1,50,000' },
-      { label: 'Infrastructure & interior setup (Est.)', amount: 125000, value: '₹1,25,000' },
-      { label: 'Technology & equipment (Est.)', amount: 100000, value: '₹1,00,000' },
-      { label: 'Software & business tools (Est.)', amount: 40000, value: '₹40,000' },
-      { label: 'Branding & launch marketing (Est.)', amount: 50000, value: '₹50,000' },
-      { label: 'Training & onboarding (Est.)', amount: 35000, value: '₹35,000' },
+      { label: 'Franchise fee', amount: 500000, value: '₹5,00,000' },
+      { label: 'Software & business tools', amount: 0, value: 'Included' },
+      { label: 'Branding & launch marketing', amount: 0, value: 'Included' },
+      { label: 'Training & onboarding', amount: 0, value: 'Included' },
       { label: 'LAX360 support & inclusions', amount: 0, value: 'Included' },
     ],
     additionalItems: [
@@ -367,12 +344,12 @@ export const franchisePackages = [
     summary:
       'Balanced commercial establishment format for multi-programme training or regional service delivery.',
     packageItems: [
-      { label: 'Franchise fee (Provisional)', amount: 250000, value: '₹2,50,000' },
-      { label: 'Infrastructure & interior setup (Est.)', amount: 300000, value: '₹3,00,000' },
-      { label: 'Technology & equipment (Est.)', amount: 225000, value: '₹2,25,000' },
-      { label: 'Software & business tools (Est.)', amount: 75000, value: '₹75,000' },
-      { label: 'Branding & launch marketing (Est.)', amount: 90000, value: '₹90,000' },
-      { label: 'Training & onboarding (Est.)', amount: 60000, value: '₹60,000' },
+      { label: 'Franchise fee', amount: 500000, value: '₹5,00,000' },
+      { label: 'Technology & equipment', amount: 500000, value: '₹5,00,000' },
+      { label: 'Infrastructure & interior setup', amount: 0, value: 'Included' },
+      { label: 'Software & business tools', amount: 0, value: 'Included' },
+      { label: 'Branding & launch marketing', amount: 0, value: 'Included' },
+      { label: 'Training & onboarding', amount: 0, value: 'Included' },
       { label: 'LAX360 support & inclusions', amount: 0, value: 'Included' },
     ],
     additionalItems: [
@@ -397,12 +374,12 @@ export const franchisePackages = [
     summary:
       'Comprehensive regional hub format suited for larger centres, multi-division operations, and expanded local capacity.',
     packageItems: [
-      { label: 'Franchise fee (Provisional)', amount: 500000, value: '₹5,00,000' },
-      { label: 'Infrastructure & interior setup (Est.)', amount: 850000, value: '₹8,50,000' },
-      { label: 'Technology & equipment (Est.)', amount: 600000, value: '₹6,00,000' },
-      { label: 'Software & business tools (Est.)', amount: 175000, value: '₹1,75,000' },
-      { label: 'Branding & launch marketing (Est.)', amount: 225000, value: '₹2,25,000' },
-      { label: 'Training & onboarding (Est.)', amount: 150000, value: '₹1,50,000' },
+      { label: 'Franchise fee', amount: 1000000, value: '₹10,00,000' },
+      { label: 'Infrastructure & interior setup (Est.)', amount: 1000000, value: '₹10,00,000' },
+      { label: 'Technology & equipment', amount: 500000, value: '₹5,00,000' },
+      { label: 'Software & business tools', amount: 0, value: 'Included' },
+      { label: 'Branding & launch marketing', amount: 0, value: 'Included' },
+      { label: 'Training & onboarding', amount: 0, value: 'Included' },
       { label: 'LAX360 support & inclusions', amount: 0, value: 'Included' },
     ],
     additionalItems: [

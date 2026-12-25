@@ -93,23 +93,6 @@ export default function FranchiseOverviewPage() {
             </div>
           </div>
         </div>
-
-        {/* Franchise Hero Key-Spec Strip (Zero Unverified Numbers) */}
-        <div className="relative z-10 mt-10 border-t border-ivory-50/12 bg-charcoal-950/70 backdrop-blur-md">
-          <div className="container-editorial grid grid-cols-2 divide-y divide-ivory-50/10 sm:grid-cols-4 sm:divide-x sm:divide-y-0">
-            {[
-              { value: '3 Divisions', label: 'Edu · Digital Marketing · IT' },
-              { value: '3 Edu Tiers', label: 'Basic · Standard · Premium' },
-              { value: 'Central Dev', label: 'No Local Eng. Team Needed' },
-              { value: '5 Phases', label: 'Plan → Set Up → Train → Launch → Grow' },
-            ].map((s) => (
-              <div key={s.label} className="px-4 py-3.5">
-                <div className="font-display text-xl font-semibold text-champagne-300">{s.value}</div>
-                <div className="text-[10px] uppercase tracking-[0.13em] text-ivory-200/70">{s.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
       </section>
 
       {/* Prominent Honest Approval Disclosure */}
@@ -234,7 +217,7 @@ export default function FranchiseOverviewPage() {
           <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-5">
             {[
               { n: '01', t: 'Lower Execution Risk', d: 'Structured brand identity, SOPs & onboarding rather than building from scratch.' },
-              { n: '02', t: 'Multi-Division Choice', d: 'Choose Education (53 courses), Digital Marketing, or IT & Software Solutions.' },
+              { n: '02', t: 'Multi-Division Choice', d: 'Choose Education (Courses), Digital Marketing, or IT & Software Solutions.' },
               { n: '03', t: 'Centralized IT Delivery', d: 'IT franchisees do not need a full local engineering team to serve SMEs.' },
               { n: '04', t: 'Training & Launch Kit', d: 'Signage standards, brand collateral, and Education faculty training.' },
               { n: '05', t: 'Honest Commercial Terms', d: 'Zero unverified fee or profit promises — finalised strictly on consultation.' },
@@ -275,7 +258,7 @@ export default function FranchiseOverviewPage() {
             tag: 'Education Division',
             heading: 'Curriculum & Faculty Orientation',
             items: [
-              '53 certification courses across 11 categories',
+              'Certification courses across technical & digital domains',
               '15/30-day & long-term internships + academic projects',
               'Faculty/staff orientation & 24-document kit (Education)',
               'Non-guaranteed placement assistance guidance',

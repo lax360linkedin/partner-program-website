@@ -110,23 +110,6 @@ export default function AuthorizedPartnerPage() {
             </div>
           </div>
         </div>
-
-        {/* Authorized Partner Hero Key-Spec Strip */}
-        <div className="relative z-10 mt-10 border-t border-ivory-50/12 bg-[#060E1F]/70 backdrop-blur-md">
-          <div className="container-editorial grid grid-cols-2 divide-y divide-ivory-50/10 sm:grid-cols-4 sm:divide-x sm:divide-y-0">
-            {[
-              { value: '5 Edu Tracks', label: 'Models A–E (lax360.in)' },
-              { value: 'Central Tech', label: 'No Independent Delivery Centre' },
-              { value: 'First Lead', label: 'Protected Ownership Rules' },
-              { value: 'No Minimum', label: 'Monthly Bank / UPI Payout' },
-            ].map((s) => (
-              <div key={s.label} className="px-4 py-3.5">
-                <div className="font-display text-xl font-semibold text-[#8CB4F0]">{s.value}</div>
-                <div className="text-[10px] uppercase tracking-[0.13em] text-ivory-200/70">{s.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
       </section>
 
       {/* Sticky Page Navigation */}
@@ -407,7 +390,7 @@ export default function AuthorizedPartnerPage() {
             heading: 'Institutional & Training Support',
             description: 'Aligned for colleges, training institutes, and corporate training partners.',
             items: [
-              '53 certification courses across 11 categories',
+              'Certification courses across technical & digital domains',
               'Internships (15/30-day, long-term) & academic projects',
               'Staff/faculty orientation & completion records',
               'Non-guaranteed placement assistance guidance',

@@ -1,16 +1,18 @@
 import React, { useState, useMemo } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Plus, Minus, Search } from 'lucide-react';
-import { faqItems, faqCategories } from '../../data/faqData';
+import { faqCategories } from '../../data/faqData';
+import { useSiteData } from '../../context/SiteDataContext';
 
 export function FaqAccordion({ defaultCategory = 'All', showControls = true, limit = null }) {
+  const { store } = useSiteData();
   const [category, setCategory] = useState(defaultCategory);
   const [search, setSearch] = useState('');
   const [openId, setOpenId] = useState(null);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
-    let list = faqItems.filter((item) => {
+    let list = store.faqs.filter((item) => {
       const catMatch = category === 'All' || item.category === category;
       const textMatch =
         !q ||
@@ -20,7 +22,7 @@ export function FaqAccordion({ defaultCategory = 'All', showControls = true, lim
     });
     if (limit) list = list.slice(0, limit);
     return list;
-  }, [category, search, limit]);
+  }, [store.faqs, category, search, limit]);
 
   return (
     <div>

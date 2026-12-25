@@ -13,6 +13,7 @@ import CataloguePage from '../pages/services/CataloguePage';
 import OfferingDetailPage from '../pages/services/OfferingDetailPage';
 import InvestmentEarningsPage from '../pages/InvestmentEarningsPage';
 import ApplicationPage from '../pages/ApplicationPage';
+import AdminDashboardPage from '../pages/admin/AdminDashboardPage';
 import {
   EligibilityPage,
   SupportPage,
@@ -86,6 +87,7 @@ export function AppRoutes() {
       <Route path="/legal/privacy" element={<LegalPage type="privacy" />} />
       <Route path="/legal/terms" element={<LegalPage type="terms" />} />
       <Route path="/legal/cookies" element={<LegalPage type="cookies" />} />
+      <Route path="/admin" element={<AdminDashboardPage />} />
 
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
