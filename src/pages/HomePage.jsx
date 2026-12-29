@@ -207,7 +207,7 @@ export default function HomePage() {
       </section>
 
       {/* 10.2 EXPLORE PARTNERSHIP MODELS — Large Editorial Panels */}
-      <section className="py-20 lg:py-28">
+      <section className="py-14 lg:py-16">
         <div className="container-editorial">
           <SectionReveal className="flex flex-col justify-between gap-6 border-b border-navy-950/12 pb-10 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
@@ -298,7 +298,7 @@ export default function HomePage() {
       />
 
       {/* 10.5 PARTNERSHIP COMPARISON */}
-      <section className="bg-ivory-100 py-20 lg:py-28">
+      <section className="bg-ivory-100 py-14 lg:py-16">
         <div className="container-editorial">
           <SectionReveal className="flex flex-col justify-between gap-6 pb-10 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
@@ -318,7 +318,7 @@ export default function HomePage() {
       </section>
 
       {/* 10.6 WHY PARTNER WITH LAX360 */}
-      <section className="py-20 lg:py-28">
+      <section className="py-14 lg:py-16">
         <div className="container-editorial">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             <SectionReveal className="lg:col-span-5">
@@ -386,7 +386,7 @@ export default function HomePage() {
       </CursorSpotlightSection>
 
       {/* 10.8 INVESTMENT & EARNINGS OVERVIEW */}
-      <section className="py-20 lg:py-28">
+      <section className="py-14 lg:py-16">
         <div className="container-editorial">
           <SectionReveal className="flex flex-col justify-between gap-6 border-b border-navy-950/12 pb-8 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
@@ -448,7 +448,7 @@ export default function HomePage() {
       </section>
 
       {/* 10.9 HOW TO JOIN LAX360 */}
-      <section className="bg-ivory-100 py-20 lg:py-28">
+      <section className="bg-ivory-100 py-14 lg:py-16">
         <div className="container-editorial">
           <SectionReveal className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div>
@@ -629,7 +629,7 @@ export default function HomePage() {
       </section>
 
       {/* 10.14 RESOURCES & DOWNLOADS PREVIEW */}
-      <section className="py-20 lg:py-24">
+      <section className="py-14 lg:py-16">
         <div className="container-editorial">
           <div className="flex flex-col justify-between gap-6 border-b border-navy-950/12 pb-8 sm:flex-row sm:items-end">
             <div>
@@ -664,7 +664,7 @@ export default function HomePage() {
       </section>
 
       {/* 10.15 FAQ PREVIEW */}
-      <section className="bg-ivory-100 py-20 lg:py-24">
+      <section className="bg-ivory-100 py-14 lg:py-16">
         <div className="container-editorial max-w-4xl">
           <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>

@@ -131,7 +131,7 @@ export default function AuthorizedPartnerPage() {
       </nav>
 
       {/* Overview & Photo */}
-      <section id="overview" className="scroll-mt-32 py-20 lg:py-24">
+      <section id="overview" className="scroll-mt-32 py-14 lg:py-16">
         <div className="container-editorial">
           <ModuleHeader
             moduleName="Programme Overview"
@@ -198,7 +198,7 @@ export default function AuthorizedPartnerPage() {
       />
 
       {/* Roles & Responsibilities Split */}
-      <section id="roles" className="scroll-mt-32 py-20 lg:py-24">
+      <section id="roles" className="scroll-mt-32 py-14 lg:py-16">
         <div className="container-editorial">
           <div className="max-w-3xl">
             <span className="eyebrow-label text-[#1F4B8F]">Clear Role Boundaries</span>

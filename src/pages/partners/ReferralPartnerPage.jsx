@@ -88,7 +88,7 @@ export default function ReferralPartnerPage() {
       </section>
 
       {/* Overview & Photo */}
-      <section className="py-20 lg:py-24">
+      <section className="py-14 lg:py-16">
         <div className="container-editorial">
           <ModuleHeader
             moduleName="Programme Overview"

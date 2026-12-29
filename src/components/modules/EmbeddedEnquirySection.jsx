@@ -68,10 +68,10 @@ export function EmbeddedEnquirySection({
     }`;
 
   return (
-    <section id="enquire" className="scroll-mt-24 bg-navy-950 py-20 text-ivory-50 lg:py-24">
-      <div className="container-editorial grid grid-cols-1 gap-12 lg:grid-cols-12">
+    <section id="enquire" className="scroll-mt-24 border-b border-ivory-50/10 bg-navy-950 py-12 text-ivory-50 lg:py-14">
+      <div className="container-editorial grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
         {/* Left Official Contact Info (verified lax360.in) */}
-        <div className="flex flex-col justify-between lg:col-span-5">
+        <div className="flex flex-col gap-6 lg:col-span-5">
           <div>
             <span className="eyebrow-label" style={{ color: accentHex }}>
               {eyebrow}

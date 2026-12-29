@@ -23,7 +23,7 @@ export function Footer({ onOpenCookies }) {
         </div>
       )}
 
-      <div className="container-editorial py-16 lg:py-20">
+      <div className="container-editorial py-10 lg:py-12">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
           {/* Brand Column */}
           <div className="lg:col-span-4">
