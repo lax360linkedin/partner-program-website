@@ -192,10 +192,10 @@ export const divisionOpportunities = [
     overview:
       'Connect retail brands, clinics, education institutes, real estate developers, and B2B firms seeking stronger search visibility, consistent social media presence, creative reels, or structured paid ad campaigns. You introduce the brand; LAX360 runs strategy, creative, ads, and reporting.',
     offerings: [
-      'Social Media Management (Facebook, Instagram, LinkedIn, Quora, Blogger & Reddit)',
-      'Search Engine Optimization (SEO), Local SEO, Google/Bing Directory Listings & Review Management',
-      'Creatives, Graphic Posters, Video Marketing & Reels + Content Publishing',
-      'Paid Advertising (Meta Ads, Google Search & PMax, LinkedIn Ads, Snapchat Ads) + Email & WhatsApp Marketing',
+      'Search Engine Optimization (SEO), Answer Engine Optimization (AEO) & Generative Engine Optimization (GEO)',
+      'Social Media Marketing (SMM), Meta Ads Management, Google Ads Management & OTT Platform Advertising',
+      'Google Business Profile Management (GMB), Online Reputation Management (ORM) & Content Marketing',
+      'Graphic Design & Poster Creation, Video & Reels Creation, Lead Generation, Email & WhatsApp Marketing, and AI Chatbots & Marketing Automation',
     ],
     whatItInvolves:
       'Noticing local or growing businesses that just launched a website, have inconsistent social media, or run offline promotions without digital visibility — and making a warm introduction to LAX360.',
@@ -428,10 +428,10 @@ export const divisionOpportunities = [
     overview:
       'Act as the trusted growth advisor for regional and B2B brands while LAX360’s creative, SEO, video, and performance-media specialists execute campaigns. Pair social media, SEO, and paid advertising directly with website launches and CRM automation.',
     offerings: [
-      'Social Media Management (FB, IG, LinkedIn, Quora, Blogger, Reddit)',
-      'SEO, Local SEO, Profile Listings & Review Management',
-      'Creatives, Graphic Posters, Video/Reels & Content Publishing',
-      'Paid Ads (Meta, Google Search/PMax, LinkedIn, Snapchat) + Email & WhatsApp Marketing',
+      'SEO, AEO & Generative Engine Optimization (GEO) + Google Business Profile Management (GMB)',
+      'Social Media Marketing (SMM), Meta Ads, Google Ads & OTT Platform Advertising',
+      'Content Marketing, Graphic Design & Poster Creation, Video & Reels Creation & Online Reputation Management (ORM)',
+      'Lead Generation, Email & WhatsApp Marketing, and AI Chatbots & Marketing Automation',
     ],
     whatItInvolves:
       'Auditing brand needs, presenting approved growth capabilities, coordinating campaign intake meetings, maintaining client communication, and expanding multi-month retainers with LAX360 execution.',
@@ -653,10 +653,10 @@ export const divisionOpportunities = [
     overview:
       'Establish a branded local LAX360 Digital Marketing office delivering social media management, SEO, creatives/video, content publishing, and paid advertising for regional businesses — backed by corporate brand standards, SOP guidance, and secure client workflows.',
     offerings: [
-      'Social Media Management (FB, IG, LinkedIn, Quora, Blogger, Reddit)',
-      'Search Engine Optimization (SEO), Local SEO & Directory/Review Management',
-      'Creatives, Graphic Posters, Video Marketing & Reels + Content Publishing',
-      'Paid Advertising (Meta, Google Search/PMax, LinkedIn, Snapchat) + Email & WhatsApp Marketing',
+      'Search Engine Optimization (SEO), Answer Engine Optimization (AEO) & Generative Engine Optimization (GEO)',
+      'Social Media Marketing (SMM), Meta Ads Management, Google Ads Management & OTT Platform Advertising',
+      'Google Business Profile Management (GMB), Content Marketing, Graphic Design & Poster Creation, Video & Reels Creation & ORM',
+      'Lead Generation, Email & WhatsApp Marketing, and AI Chatbots & Marketing Automation',
     ],
     whatItInvolves:
       'Operating a lean creative & client-coordination office with computers, high-speed internet, marketing/analytics subscriptions, secure client data storage, approved signage, and a dedicated core team.',

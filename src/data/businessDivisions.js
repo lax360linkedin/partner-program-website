@@ -199,11 +199,21 @@ export const educationCourseCategories = [
 ];
 
 export const digitalMarketingCoreServices = [
-  { group: 'Reach', title: 'Social Media Management', detail: 'Consistent content & engagement across Facebook, Instagram, LinkedIn, Quora, Blogger & Reddit.' },
-  { group: 'Be Found', title: 'Search Engine Optimization (SEO)', detail: 'Organic visibility, local SEO, Google/Bing directory listings & review management.' },
-  { group: 'Create & Publish', title: 'Creatives & Visual Production', detail: 'Brand-consistent graphic posters, campaign visuals, video marketing & reels.' },
-  { group: 'Create & Publish', title: 'Content Publishing', detail: 'Editorial calendars, blog/article messaging & channel-aligned storytelling.' },
-  { group: 'Reach', title: 'Paid Advertising', detail: 'Targeted Meta Ads, Google Search & Performance Max, LinkedIn Ads & Snapchat Ads.' },
+  { group: 'Search & AI Discovery', title: 'Search Engine Optimization (SEO)', detail: 'Technical, on-page, and off-page SEO to boost organic search rankings and qualified website traffic.' },
+  { group: 'Search & AI Discovery', title: 'Answer Engine Optimization (AEO)', detail: 'Structured Q&A, schema, and concise answer formatting for voice assistants and AI answer engines.' },
+  { group: 'Search & AI Discovery', title: 'Generative Engine Optimization (GEO)', detail: 'Brand authority and citation optimization across AI search and generative discovery platforms.' },
+  { group: 'Social & Community', title: 'Social Media Marketing (SMM)', detail: 'Consistent strategy, publishing, and audience engagement across Instagram, Facebook, LinkedIn, and more.' },
+  { group: 'Paid Media', title: 'Meta Ads Management', detail: 'Targeted Facebook and Instagram ad campaigns engineered for reach, engagement, and conversions.' },
+  { group: 'Paid Media', title: 'Google Ads Management', detail: 'Search, Display, Shopping, and Performance Max campaigns with transparent ROI tracking.' },
+  { group: 'Paid Media', title: 'OTT Platform Advertising', detail: 'High-impact streaming and connected-TV video placements on leading regional and national OTT platforms.' },
+  { group: 'Local & Reputation', title: 'Google Business Profile Management (GMB)', detail: 'Complete GMB optimization, local map pack visibility, updates, and regional discovery.' },
+  { group: 'Creative & Content', title: 'Content Marketing', detail: 'Editorial calendars, blogs, ad copy, and brand storytelling aligned with buyer journeys.' },
+  { group: 'Creative & Content', title: 'Graphic Design & Poster Creation', detail: 'Brand-consistent campaign posters, social creatives, carousels, and promotional visuals.' },
+  { group: 'Creative & Content', title: 'Video & Reels Creation', detail: 'Short-form reels, product explainers, and engaging brand video production for social and ads.' },
+  { group: 'Conversion & Automation', title: 'Lead Generation', detail: 'Full-funnel landing pages, ad funnels, and multi-channel prospect capture campaigns.' },
+  { group: 'Conversion & Automation', title: 'Email & WhatsApp Marketing', detail: 'Segmented broadcast campaigns, drip sequences, and direct customer engagement workflows.' },
+  { group: 'Conversion & Automation', title: 'AI Chatbots & Marketing Automation', detail: '24/7 conversational lead qualification, instant replies, and automated CRM follow-ups.' },
+  { group: 'Local & Reputation', title: 'Online Reputation Management (ORM)', detail: 'Review monitoring, brand sentiment protection, and proactive customer trust building.' },
 ];
 
 export const technologyPartnersNote = {
@@ -319,21 +329,21 @@ export const businessDivisions = [
     eyebrow: 'Division 04 · Digital Marketing',
     headline: 'Help Businesses Grow in the Digital World.',
     summary:
-      'Social media management, SEO & local SEO, creative visuals & videos/reels, content publishing, paid advertising (Meta, Google Search/PMax, LinkedIn, Snapchat), email & WhatsApp marketing, and directory listings.',
+      'End-to-end growth services spanning SEO, AEO, GEO, Social Media Marketing, Meta Ads, Google Ads, OTT Platform Advertising, GMB, Content Marketing, Graphic Design, Video & Reels, Lead Generation, Email & WhatsApp Marketing, AI Chatbots & Marketing Automation, and ORM.',
     description:
-      'Ideal alongside website and software launches — helping brands build consistent social presence, regional search discoverability, and structured lead-generation campaigns backed by transparent reporting.',
+      'Ideal alongside website and software launches — helping brands build search and AI-engine discoverability, creative authority, multi-channel paid campaigns, automated lead capture, and strong online reputation.',
     accentHex: '#E0824E',
     surfaceBg: 'bg-burgundy-950',
     image: assetRegistry.digitalMarketing,
     status: '',
     applicableModels: ['authorized', 'referral', 'franchise'],
     featuredServices: [
-      'Social Media Management (FB, IG, LinkedIn, Quora, Reddit)',
-      'SEO, Local SEO & Directory / Review Management',
-      'Creatives, Graphic Design, Video & Reels',
-      'Content Publishing & Brand Storytelling',
-      'Paid Ads (Meta, Google Search/PMax, LinkedIn, Snapchat)',
-      'Email & WhatsApp Campaigns + Analytics Reporting',
+      'SEO, AEO & Generative Engine Optimization (GEO)',
+      'Social Media Marketing (SMM) & Content Marketing',
+      'Meta Ads, Google Ads & OTT Platform Advertising',
+      'Google Business Profile (GMB) & Online Reputation Management (ORM)',
+      'Graphic Design & Poster Creation, Video & Reels Creation',
+      'Lead Generation, Email & WhatsApp Marketing, AI Chatbots & Marketing Automation',
     ],
     partnerValue:
       'Accessible entry point for almost every commercial business looking to attract, engage, and convert digital audiences.',

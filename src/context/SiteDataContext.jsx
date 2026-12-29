@@ -9,7 +9,7 @@ import { faqItems as defaultFaqs } from '../data/faqData';
 import { resourcesList as defaultResources } from '../data/resourcesData';
 import { siteConfig as defaultSiteConfig } from '../config/siteConfig';
 
-const STORAGE_KEY = 'lax360_admin_store_v4';
+const STORAGE_KEY = 'lax360_admin_store_v5';
 
 const defaultEnquiries = [
   {

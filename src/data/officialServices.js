@@ -87,14 +87,14 @@ export const officialServices = [
     image: assetRegistry.digitalMarketing,
     divisionPath: '/opportunities/digital-marketing',
     highlights: [
-      'Social Media Management & Community Engagement',
-      'SEO, Local SEO & Directory / Review Management',
-      'Creatives, Graphic Design, Video & Reels',
-      'Paid Ads (Meta, Google, LinkedIn, Snapchat)',
+      'SEO, AEO, GEO & Google Business Profile (GMB)',
+      'SMM, Meta Ads, Google Ads & OTT Platform Advertising',
+      'Content Marketing, Graphic Design & Video / Reels Creation',
+      'Lead Gen, Email & WhatsApp, AI Chatbots, Automation & ORM',
     ],
     home: {
       summary:
-        'End-to-end brand visibility covering social media management, SEO, local search, creative production, content publishing, and multi-channel paid advertising.',
+        'Full-spectrum digital growth covering SEO, AEO, GEO, SMM, Meta & Google Ads, OTT Advertising, GMB, Content Marketing, Graphic Design, Video & Reels, Lead Generation, Email & WhatsApp Marketing, AI Chatbots & Automation, and ORM.',
       ctaLabel: 'Explore Digital Marketing',
       to: '/opportunities/digital-marketing',
     },

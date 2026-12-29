@@ -408,8 +408,8 @@ export default function OpportunityDeepDivePage({ modelProp }) {
             <>
               <ModuleHeader
                 moduleName="Official Marketing Capabilities"
-                heading="Five Core Digital Marketing Pillars"
-                description="Multi-channel visibility, creative production, SEO, and paid advertising delivered with transparent reporting."
+                heading="Core Digital Marketing Services"
+                description="Multi-channel visibility, AI search optimization, creative production, paid media, and marketing automation delivered with transparent reporting."
                 accentHex={div.accentHex}
               />
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
