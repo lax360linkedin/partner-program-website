@@ -825,8 +825,39 @@ export function SettingsAndStoriesPanel() {
     deleteTestimonial,
     updateContactSettings,
     resetAllDefaults,
+    importConfigJson,
   } = useSiteData();
   const [tm, setTm] = useState({ author: '', city: '', model: 'Authorized Partner', quote: '' });
+  const [newPasscode, setNewPasscode] = useState('');
+  const [passNotice, setPassNotice] = useState('');
+  const [importNotice, setImportNotice] = useState('');
+
+  const handlePasscodeUpdate = (e) => {
+    e.preventDefault();
+    if (newPasscode.trim().length < 6) {
+      setPassNotice('Passcode must be at least 6 characters.');
+      return;
+    }
+    try {
+      localStorage.setItem('lax360_admin_passcode_v1', newPasscode.trim());
+      setNewPasscode('');
+      setPassNotice('Admin passcode updated for this browser.');
+    } catch {
+      setPassNotice('Unable to save passcode.');
+    }
+  };
+
+  const handleImportFile = (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const ok = importConfigJson(String(reader.result || ''));
+      setImportNotice(ok ? 'Configuration imported successfully.' : 'Invalid configuration JSON file.');
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
 
   const exportJson = () => {
     const blob = new Blob([JSON.stringify(store, null, 2)], { type: 'application/json' });
@@ -969,6 +1000,10 @@ export function SettingsAndStoriesPanel() {
               <Download className="h-4 w-4" />
               <span>Export Config JSON</span>
             </button>
+            <label className="btn-outline-light cursor-pointer">
+              <span>Import Config JSON</span>
+              <input type="file" accept="application/json" onChange={handleImportFile} className="hidden" />
+            </label>
             <button
               type="button"
               onClick={resetAllDefaults}
@@ -986,7 +1021,38 @@ export function SettingsAndStoriesPanel() {
               <ExternalLink className="h-3.5 w-3.5" />
             </a>
           </div>
+          {importNotice && (
+            <p className="mt-3 text-xs text-champagne-300">{importNotice}</p>
+          )}
         </div>
+      </div>
+
+      {/* Private Admin Security */}
+      <div className="rounded-sm border border-navy-950/12 bg-white p-6">
+        <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-champagne-600">
+          Security &amp; Access Control
+        </span>
+        <h3 className="mt-1 font-display text-2xl font-semibold text-navy-950">
+          Update Admin Passcode
+        </h3>
+        <p className="mt-1 text-xs text-navy-900/70">
+          Set a custom administrator passcode (minimum 6 characters) for locking/unlocking this private console.
+        </p>
+        <form onSubmit={handlePasscodeUpdate} className="mt-4 flex flex-wrap items-center gap-3 text-xs">
+          <input
+            type="password"
+            value={newPasscode}
+            onChange={(e) => setNewPasscode(e.target.value)}
+            placeholder="New passcode (min 6 chars)"
+            className="w-full max-w-xs rounded-sm border border-navy-950/15 bg-ivory-50 px-3 py-2"
+          />
+          <button type="submit" className="btn-primary-navy">
+            Save Passcode
+          </button>
+        </form>
+        {passNotice && (
+          <p className="mt-2.5 text-xs font-medium text-emerald-800">{passNotice}</p>
+        )}
       </div>
     </div>
   );

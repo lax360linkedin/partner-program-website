@@ -245,7 +245,6 @@ export const siteConfig = {
           { label: 'Contact & Enquiry', to: '/contact' },
           { label: 'Partner Portal Login', to: 'https://partnerportal.lax360.in/', external: true },
           { label: 'LAX360 Corporate Site', to: 'https://lax360.in/', external: true },
-          { label: 'Admin Console', to: '/admin' },
         ],
       },
     ],
