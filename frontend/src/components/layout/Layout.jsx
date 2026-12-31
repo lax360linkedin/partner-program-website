@@ -6,8 +6,11 @@ import { CookieConsent } from './CookieConsent';
 import { AIPartnershipAssistant } from '../assistant/AIPartnershipAssistant';
 import { ScrollProgressRail, PageTransition } from '../motion/MotionPrimitives';
 import { CursorAtmosphere } from '../motion/CursorAtmosphere';
+import { useSiteData } from '../../context/SiteDataContext';
 
 export function Layout({ children }) {
+  const { store } = useSiteData();
+  const design = store.designSettings || {};
   const [cookieModalOpen, setCookieModalOpen] = useState(false);
   const { pathname, hash } = useLocation();
 
@@ -42,6 +45,15 @@ export function Layout({ children }) {
       <ScrollProgressRail />
       <CursorAtmosphere />
       <Header />
+
+      {design.customBannerEnabled && design.customBannerText && (
+        <div
+          className="fixed inset-x-0 top-[76px] z-50 px-4 py-1.5 text-center text-xs font-semibold text-navy-950 shadow-sm"
+          style={{ backgroundColor: design.primaryAccent || '#C49A4B' }}
+        >
+          {design.customBannerText}
+        </div>
+      )}
 
       <main id="main-content" className="flex-1">
         <PageTransition routeKey={pathname}>{children}</PageTransition>

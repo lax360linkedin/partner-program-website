@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Menu, X, Search, ExternalLink, ArrowUpRight, Calendar } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 import { SearchModal } from './SearchModal';
+import { useSiteData } from '../../context/SiteDataContext';
 
 /**
  * Minimal, luxury global header displaying strictly the four primary navigation links:
@@ -12,6 +13,12 @@ import { SearchModal } from './SearchModal';
  * No dropdown/mega menus in the header; all other routes remain intact & linked via Footer/Search.
  */
 export function Header() {
+  const { store } = useSiteData();
+  const siteSettings = store.siteSettings || {};
+  const primaryNav =
+    siteSettings.navLinks && siteSettings.navLinks.length > 0
+      ? siteSettings.navLinks
+      : siteConfig.navigation.primary;
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -69,8 +76,17 @@ export function Header() {
             aria-label="LAX360 Partner & Franchise Program — Home"
           >
             <img
-              src={siteConfig.logo.src}
-              alt={siteConfig.logo.alt}
+              src={
+                siteSettings.logoSrc && !siteSettings.logoSrc.startsWith('/assets/')
+                  ? siteSettings.logoSrc
+                  : siteConfig.logo.src
+              }
+              alt={siteSettings.logoAlt || siteConfig.logo.alt}
+              onError={(e) => {
+                if (e.currentTarget.src !== siteConfig.logo.src) {
+                  e.currentTarget.src = siteConfig.logo.src;
+                }
+              }}
               className="h-10 w-10 shrink-0 object-contain drop-shadow-sm xl:h-11 xl:w-11"
             />
             <div className="flex flex-col leading-none">
@@ -96,7 +112,7 @@ export function Header() {
             aria-label="Main navigation"
             className="hidden items-center gap-0.5 md:flex lg:gap-2 xl:gap-5"
           >
-            {siteConfig.navigation.primary.map((item) => {
+            {primaryNav.map((item) => {
               const active = isNavActive(item.to);
               return (
                 <Link
@@ -219,7 +235,7 @@ export function Header() {
             >
               <div className="mx-auto w-full px-5 py-5">
                 <nav aria-label="Mobile navigation" className="divide-y divide-navy-950/10">
-                  {siteConfig.navigation.primary.map((item) => {
+                  {primaryNav.map((item) => {
                     const active = isNavActive(item.to);
                     return (
                       <Link

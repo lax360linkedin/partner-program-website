@@ -16,62 +16,82 @@ import {
   Eye,
   EyeOff,
   ShieldCheck,
+  FileEdit,
+  Image as ImageIcon,
+  Palette,
+  Sliders,
+  Briefcase,
 } from 'lucide-react';
 import { useDocumentMeta } from '../../hooks/useDocumentMeta';
 import { siteConfig } from '../../config/siteConfig';
 import { useSiteData } from '../../context/SiteDataContext';
+import { apiClient, getAdminToken, setAdminToken } from '../../services/apiClient';
 import {
   AdminOverviewPanel,
   EnquiriesManagerPanel,
-  ServicesManagerPanel,
   FinancialsManagerPanel,
   PartnersDirectoryPanel,
   FaqsResourcesPanel,
   SettingsAndStoriesPanel,
 } from '../../components/admin/AdminModules';
-
-const SESSION_KEY = 'lax360_admin_auth_v1';
-const PASSCODE_STORAGE_KEY = 'lax360_admin_passcode_v1';
+import {
+  PageContentManagerPanel,
+  MediaManagerPanel,
+  ProgramsManagerPanel,
+  DesignManagerPanel,
+  SiteSettingsPanel,
+} from '../../components/admin/AdminCmsPanels';
 
 const DEFAULT_ADMIN_EMAIL =
   (typeof import.meta !== 'undefined' && import.meta.env?.VITE_ADMIN_EMAIL) || 'admin@lax360.in';
-const ENV_ADMIN_PASSCODE =
-  (typeof import.meta !== 'undefined' && import.meta.env?.VITE_ADMIN_PASSCODE) || 'LAX360@Admin2026';
-
-function getActivePasscode() {
-  try {
-    return localStorage.getItem(PASSCODE_STORAGE_KEY) || ENV_ADMIN_PASSCODE;
-  } catch {
-    return ENV_ADMIN_PASSCODE;
-  }
-}
 
 const NAV_TABS = [
   { id: 'overview', label: 'Overview', icon: LayoutDashboard },
+  { id: 'pages', label: 'Pages & Sections', icon: FileEdit },
+  { id: 'media', label: 'Media Library', icon: ImageIcon },
+  { id: 'programs', label: 'Partner Programs', icon: Briefcase },
+  { id: 'design', label: 'Design & Layout', icon: Palette },
+  { id: 'site-settings', label: 'Website Settings', icon: Sliders },
   { id: 'enquiries', label: 'Enquiries Inbox', icon: Inbox },
-  { id: 'services', label: 'Service Categories', icon: Layers },
   { id: 'financials', label: 'Financials & Calculators', icon: Calculator },
   { id: 'partners', label: 'Partner Directory', icon: Users },
   { id: 'content', label: 'FAQs & Resources', icon: BookOpen },
-  { id: 'settings', label: 'Stories & Settings', icon: Settings },
+  { id: 'settings', label: 'Stories & Security', icon: Settings },
 ];
 
 export default function AdminDashboardPage() {
-  const { store } = useSiteData();
-  const [authenticated, setAuthenticated] = useState(() => {
-    try {
-      return sessionStorage.getItem(SESSION_KEY) === '1';
-    } catch {
-      return false;
-    }
-  });
+  const { store, backendStatus, syncAdminBootstrap } = useSiteData();
+  const [authenticated, setAuthenticated] = useState(false);
+  const [adminUser, setAdminUser] = useState(null);
+  const [checkingAuth, setCheckingAuth] = useState(() => Boolean(getAdminToken()));
   const [email, setEmail] = useState(DEFAULT_ADMIN_EMAIL);
   const [passcode, setPasscode] = useState('');
   const [showPass, setShowPass] = useState(false);
   const [authError, setAuthError] = useState('');
+  const [submittingAuth, setSubmittingAuth] = useState(false);
 
   const [activeTab, setActiveTab] = useState('overview');
   const [mobileMenu, setMobileMenu] = useState(false);
+
+  useEffect(() => {
+    const token = getAdminToken();
+    if (!token) {
+      setCheckingAuth(false);
+      return;
+    }
+    apiClient
+      .getMe()
+      .then((res) => {
+        setAdminUser(res.user);
+        setAuthenticated(true);
+        syncAdminBootstrap();
+      })
+      .catch(() => {
+        setAdminToken('');
+        setAuthenticated(false);
+      })
+      .finally(() => setCheckingAuth(false));
+  }, []);
 
   const currentTab = NAV_TABS.find((t) => t.id === activeTab) || NAV_TABS[0];
   const newEnquiriesCount = store.enquiries.filter((e) => e.status === 'New').length;
@@ -103,36 +123,44 @@ export default function AdminDashboardPage() {
     };
   }, []);
 
-  const handleLogin = (e) => {
+  const handleLogin = async (e) => {
     e.preventDefault();
-    const expectedPass = getActivePasscode();
-    if (
-      email.trim().toLowerCase() === DEFAULT_ADMIN_EMAIL.toLowerCase() &&
-      passcode === expectedPass
-    ) {
-      try {
-        sessionStorage.setItem(SESSION_KEY, '1');
-      } catch {
-        // ignore storage restrictions
-      }
-      setAuthError('');
+    setAuthError('');
+    setSubmittingAuth(true);
+    try {
+      const res = await apiClient.login(email.trim(), passcode);
+      setAdminToken(res.token);
+      setAdminUser(res.user);
       setPasscode('');
       setAuthenticated(true);
-    } else {
-      setAuthError('Invalid administrator email or passcode.');
+      await syncAdminBootstrap();
+    } catch (err) {
+      setAuthError(err.message || 'Invalid administrator email or passcode.');
+    } finally {
+      setSubmittingAuth(false);
     }
   };
 
-  const handleLock = () => {
+  const handleLock = async () => {
     try {
-      sessionStorage.removeItem(SESSION_KEY);
+      await apiClient.logout();
     } catch {
-      // ignore
+      // ignore if already expired
     }
+    setAdminToken('');
+    setAdminUser(null);
     setAuthenticated(false);
     setPasscode('');
     setAuthError('');
   };
+
+  if (checkingAuth) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-navy-950 text-xs font-semibold uppercase tracking-[0.16em] text-champagne-300">
+        Verifying Admin Session...
+      </div>
+    );
+  }
 
   if (!authenticated) {
     return (
@@ -217,9 +245,9 @@ export default function AdminDashboardPage() {
               </div>
             )}
 
-            <button type="submit" className="btn-primary-champagne w-full justify-center py-3">
+            <button type="submit" disabled={submittingAuth} className="btn-primary-champagne w-full justify-center py-3 disabled:opacity-60">
               <ShieldCheck className="h-4 w-4" />
-              <span>Unlock Admin Console</span>
+              <span>{submittingAuth ? 'Signing In...' : 'Unlock Admin Console'}</span>
             </button>
           </form>
 
@@ -235,9 +263,9 @@ export default function AdminDashboardPage() {
   }
 
   return (
-    <div className="min-h-screen bg-ivory-50 text-navy-950 lg:grid lg:grid-cols-12">
-      {/* Desktop Sidebar */}
-      <aside className="hidden flex-col justify-between bg-navy-950 p-6 text-ivory-50 lg:col-span-3 lg:flex xl:col-span-2">
+    <div className="flex h-screen overflow-hidden bg-ivory-50 text-navy-950">
+      {/* Fixed Desktop Sidebar */}
+      <aside className="hidden h-full w-64 shrink-0 flex-col justify-between overflow-y-auto bg-navy-950 p-6 text-ivory-50 lg:flex xl:w-72">
         <div>
           <Link to="/" className="flex items-center gap-3 border-b border-ivory-50/12 pb-5">
             <img
@@ -307,9 +335,9 @@ export default function AdminDashboardPage() {
       </aside>
 
       {/* Main Content Workspace */}
-      <div className="flex flex-col lg:col-span-9 xl:col-span-10">
-        {/* Top Admin Header Bar */}
-        <header className="sticky top-0 z-30 flex items-center justify-between gap-4 border-b border-navy-950/12 bg-white px-5 py-4 sm:px-8">
+      <div className="flex min-w-0 flex-1 flex-col overflow-hidden">
+        {/* Fixed Top Admin Header Bar */}
+        <header className="z-30 flex shrink-0 items-center justify-between gap-4 border-b border-navy-950/12 bg-white px-5 py-4 sm:px-8">
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -321,7 +349,7 @@ export default function AdminDashboardPage() {
             </button>
             <div>
               <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-champagne-600">
-                LAX360 Private Management Workspace
+                LAX360 Private Workspace · {backendStatus === 'connected' ? 'Python API Connected' : 'API Offline'} {adminUser ? `· ${adminUser.role}` : ''}
               </span>
               <h1 className="font-display text-2xl font-semibold text-navy-950 sm:text-3xl">
                 {currentTab.label}
@@ -347,7 +375,7 @@ export default function AdminDashboardPage() {
 
         {/* Mobile Drawer */}
         {mobileMenu && (
-          <nav className="border-b border-navy-950/12 bg-navy-950 p-4 text-ivory-50 lg:hidden">
+          <nav className="max-h-[60vh] shrink-0 overflow-y-auto border-b border-navy-950/12 bg-navy-950 p-4 text-ivory-50 lg:hidden">
             <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
               {NAV_TABS.map((t) => {
                 const Icon = t.icon;
@@ -373,11 +401,15 @@ export default function AdminDashboardPage() {
           </nav>
         )}
 
-        {/* Workspace Body */}
-        <main className="flex-1 p-5 sm:p-8">
-          {activeTab === 'overview' && <AdminOverviewPanel onNavigate={setActiveTab} />}
+        {/* Independently Scrollable Workspace Body */}
+        <main className="flex-1 overflow-y-auto p-5 sm:p-8">
+          {activeTab === 'overview' && <AdminOverviewPanel onNavigateTab={setActiveTab} />}
+          {activeTab === 'pages' && <PageContentManagerPanel />}
+          {activeTab === 'media' && <MediaManagerPanel />}
+          {activeTab === 'programs' && <ProgramsManagerPanel />}
+          {activeTab === 'design' && <DesignManagerPanel />}
+          {activeTab === 'site-settings' && <SiteSettingsPanel />}
           {activeTab === 'enquiries' && <EnquiriesManagerPanel />}
-          {activeTab === 'services' && <ServicesManagerPanel />}
           {activeTab === 'financials' && <FinancialsManagerPanel />}
           {activeTab === 'partners' && <PartnersDirectoryPanel />}
           {activeTab === 'content' && <FaqsResourcesPanel />}

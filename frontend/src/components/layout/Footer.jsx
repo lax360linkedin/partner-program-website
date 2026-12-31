@@ -2,8 +2,11 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ExternalLink, ShieldCheck } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
+import { useSiteData } from '../../context/SiteDataContext';
 
 export function Footer({ onOpenCookies }) {
+  const { store } = useSiteData();
+  const siteSettings = store.siteSettings || {};
   const year = siteConfig.copyrightYear || new Date().getFullYear();
 
   return (
@@ -29,8 +32,17 @@ export function Footer({ onOpenCookies }) {
           <div className="lg:col-span-4">
             <Link to="/" className="inline-flex items-center gap-3.5">
               <img
-                src={siteConfig.logo.src}
-                alt={siteConfig.logo.alt}
+                src={
+                  siteSettings.logoSrc && !siteSettings.logoSrc.startsWith('/assets/')
+                    ? siteSettings.logoSrc
+                    : siteConfig.logo.src
+                }
+                alt={siteSettings.logoAlt || siteConfig.logo.alt}
+                onError={(e) => {
+                  if (e.currentTarget.src !== siteConfig.logo.src) {
+                    e.currentTarget.src = siteConfig.logo.src;
+                  }
+                }}
                 className="h-14 w-14 shrink-0 object-contain"
               />
               <div>
@@ -43,12 +55,12 @@ export function Footer({ onOpenCookies }) {
               </div>
             </Link>
             <p className="mt-5 font-display text-2xl font-medium text-ivory-50">
-              {siteConfig.siteTitle}
+              {siteSettings.brandName || siteConfig.siteTitle}
             </p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-ivory-200/70">
-              Operated by {siteConfig.legalName}. A dedicated public opportunity platform connecting
-              entrepreneurs, professionals, investors, and organizations across technology, AI,
-              education, and digital business services.
+              Operated by {siteSettings.legalName || siteConfig.legalName}.{' '}
+              {siteSettings.footerDescription ||
+                'A dedicated public opportunity platform connecting entrepreneurs, professionals, investors, and organizations across technology, AI, education, and digital business services.'}
             </p>
 
             <div className="mt-6 space-y-2 border-t border-ivory-50/10 pt-5 text-xs text-ivory-200/75">

@@ -17,6 +17,7 @@ import { EmbeddedEnquirySection } from '../../components/modules/EmbeddedEnquiry
 import { AgreementOverviewSection } from '../../components/modules/AgreementOverviewSection';
 import { ModuleHeader } from '../../components/modules/ModuleHeader';
 import { OfficialServicesShowcase } from '../../components/modules/OfficialServicesShowcase';
+import { PartnerDivisionsLayout } from '../../components/modules/PartnerDivisionsSidebar';
 import { FaqAccordion } from '../../components/common/FaqAccordion';
 import { StatusTag } from '../../components/common/UIPrimitives';
 import { partnershipModels, officialCommissionRules } from '../../data/partnershipModels';
@@ -87,7 +88,8 @@ export default function ReferralPartnerPage() {
         </div>
       </section>
 
-      {/* Overview & Photo */}
+      <PartnerDivisionsLayout model="referral" accentHex="#0F766E">
+        {/* Overview & Photo */}
       <section className="py-14 lg:py-16">
         <div className="container-editorial">
           <ModuleHeader
@@ -400,6 +402,7 @@ export default function ReferralPartnerPage() {
 
       {/* Referral Partner Agreement */}
       <AgreementOverviewSection model="referral" accentHex="#0F766E" />
+      </PartnerDivisionsLayout>
 
       {/* Embedded Referral Enquiry Form */}
       <EmbeddedEnquirySection

@@ -6,3 +6,8 @@ dist-ssr
 .env.*
 .DS_Store
 *.log
+backend/.venv
+backend/data
+backend/uploads
+__pycache__
+*.pyc

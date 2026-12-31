@@ -25,6 +25,7 @@ import { EmbeddedEnquirySection } from '../../components/modules/EmbeddedEnquiry
 import { AgreementOverviewSection } from '../../components/modules/AgreementOverviewSection';
 import { ModuleHeader } from '../../components/modules/ModuleHeader';
 import { OfficialServicesShowcase } from '../../components/modules/OfficialServicesShowcase';
+import { PartnerDivisionsLayout } from '../../components/modules/PartnerDivisionsSidebar';
 import { FaqAccordion } from '../../components/common/FaqAccordion';
 import { StatusTag } from '../../components/common/UIPrimitives';
 import { partnershipModels, onboardingJourney, officialCommissionRules } from '../../data/partnershipModels';
@@ -117,7 +118,7 @@ export default function AuthorizedPartnerPage() {
         aria-label="Authorized Partner sections"
         className="sticky top-[76px] z-30 border-b border-navy-950/12 bg-ivory-50 shadow-sm"
       >
-        <div className="container-editorial flex gap-6 overflow-x-auto py-3.5 text-xs font-semibold uppercase tracking-[0.12em]">
+        <div className="container-editorial flex flex-wrap gap-x-5 gap-y-2 py-3 text-[11px] font-semibold uppercase tracking-[0.1em]">
           {sectionsNav.map((s) => (
             <a
               key={s.id}
@@ -130,7 +131,8 @@ export default function AuthorizedPartnerPage() {
         </div>
       </nav>
 
-      {/* Overview & Photo */}
+      <PartnerDivisionsLayout model="authorized" accentHex="#1F4B8F">
+        {/* Overview & Photo */}
       <section id="overview" className="scroll-mt-32 py-14 lg:py-16">
         <div className="container-editorial">
           <ModuleHeader
@@ -469,6 +471,7 @@ export default function AuthorizedPartnerPage() {
 
       {/* Authorized Partner Agreement */}
       <AgreementOverviewSection model="authorized" accentHex="#1F4B8F" />
+      </PartnerDivisionsLayout>
 
       <EmbeddedEnquirySection
         defaultModel="authorized"

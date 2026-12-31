@@ -27,6 +27,7 @@ import { EmbeddedEnquirySection } from '../../components/modules/EmbeddedEnquiry
 import { AgreementOverviewSection } from '../../components/modules/AgreementOverviewSection';
 import { ModuleHeader } from '../../components/modules/ModuleHeader';
 import { OfficialServicesShowcase } from '../../components/modules/OfficialServicesShowcase';
+import { PartnerDivisionsLayout } from '../../components/modules/PartnerDivisionsSidebar';
 import { assetRegistry } from '../../data/assetRegistry';
 import { FaqAccordion } from '../../components/common/FaqAccordion';
 import { StatusTag } from '../../components/common/UIPrimitives';
@@ -95,7 +96,8 @@ export default function FranchiseOverviewPage() {
         </div>
       </section>
 
-      {/* Prominent Honest Approval Disclosure */}
+      <PartnerDivisionsLayout model="franchise" accentHex="#C49A4B">
+        {/* Prominent Honest Approval Disclosure */}
       <div className="border-b border-amber-700/20 bg-amber-50">
         <div className="container-editorial flex items-start gap-3 py-4 text-xs leading-relaxed text-amber-950 sm:text-sm">
           <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" />
@@ -454,6 +456,7 @@ export default function FranchiseOverviewPage() {
 
       {/* Franchise Agreement */}
       <AgreementOverviewSection model="franchise" accentHex="#A67E35" />
+      </PartnerDivisionsLayout>
 
       <EmbeddedEnquirySection
         defaultModel="franchise"

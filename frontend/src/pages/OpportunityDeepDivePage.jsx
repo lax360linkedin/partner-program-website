@@ -7,6 +7,7 @@ import { FluidShaderCanvas } from '../components/motion/FluidShaderCanvas';
 import { EditorialHeroStage } from '../components/motion/HeroMotionVisual';
 import { InteractiveSheenHeading, MagneticTiltImage } from '../components/motion/InteractiveEffects';
 import { ModuleHeader } from '../components/modules/ModuleHeader';
+import { PartnerDivisionsLayout } from '../components/modules/PartnerDivisionsSidebar';
 import { SupportMatrixTabs } from '../components/modules/SupportMatrixTabs';
 import { PhaseRoadmap } from '../components/modules/PhaseRoadmap';
 import { AgreementOverviewSection } from '../components/modules/AgreementOverviewSection';
@@ -153,7 +154,7 @@ export default function OpportunityDeepDivePage({ modelProp }) {
         aria-label="Service opportunity sections"
         className="sticky top-[76px] z-30 border-b border-navy-950/12 bg-ivory-50 shadow-sm"
       >
-        <div className="container-editorial flex gap-6 overflow-x-auto py-3.5 text-xs font-semibold uppercase tracking-[0.12em]">
+        <div className="container-editorial flex flex-wrap gap-x-5 gap-y-2 py-3 text-[11px] font-semibold uppercase tracking-[0.1em]">
           {sectionLinks.map((s) => (
             <a
               key={s.id}
@@ -166,7 +167,8 @@ export default function OpportunityDeepDivePage({ modelProp }) {
         </div>
       </nav>
 
-      {/* 3. Opportunity Overview + Visual */}
+      <PartnerDivisionsLayout model={model} activeDivision={division} accentHex={div.accentHex}>
+        {/* 3. Opportunity Overview + Visual */}
       <section id="overview" className="scroll-mt-32 py-16 lg:py-20">
         <div className="container-editorial">
           <ModuleHeader
@@ -476,6 +478,7 @@ export default function OpportunityDeepDivePage({ modelProp }) {
           </div>
         </div>
       </section>
+      </PartnerDivisionsLayout>
 
       {/* 12. Embedded Consultation & Enquiry */}
       <EmbeddedEnquirySection

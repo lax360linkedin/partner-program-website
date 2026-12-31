@@ -12,42 +12,45 @@ import {
   EyeOff,
 } from 'lucide-react';
 import { useSiteData } from '../../context/SiteDataContext';
+import { apiClient } from '../../services/apiClient';
 
 const formatINR = (n) => `₹${Math.round(Number(n) || 0).toLocaleString('en-IN')}`;
 
 /* ============================================================================
  * 1. OVERVIEW & ANALYTICS
  * ========================================================================== */
-export function AdminOverviewPanel({ onNavigateTab }) {
-  const { store } = useSiteData();
-  const availableCount = store.services.filter((s) => !s.isUpcoming).length;
-  const upcomingCount = store.services.filter((s) => s.isUpcoming).length;
+export function AdminOverviewPanel({ onNavigateTab, onNavigate }) {
+  const { store, backendStatus } = useSiteData();
+  const go = onNavigateTab || onNavigate || (() => {});
+  const totalPages = (store.pages || []).length;
+  const totalSections = (store.pages || []).reduce((acc, p) => acc + p.sections.length, 0);
+  const mediaCount = (store.mediaLibrary || []).length;
   const newEnquiries = store.enquiries.filter((e) => e.status === 'New').length;
 
   const kpis = [
     {
-      label: 'Service Categories',
-      value: store.services.length,
-      sub: `${availableCount} Available · ${upcomingCount} Under Development`,
-      tab: 'services',
+      label: 'Website Pages & Sections',
+      value: `${totalPages} / ${totalSections}`,
+      sub: 'Pages & editable sections',
+      tab: 'pages',
     },
     {
-      label: 'Enquiries & Applications',
+      label: 'Media Library',
+      value: mediaCount,
+      sub: 'Page-wise & bulk-upload assets',
+      tab: 'media',
+    },
+    {
+      label: 'Partner Programs',
+      value: 3,
+      sub: 'Referral · Authorized · Franchise',
+      tab: 'programs',
+    },
+    {
+      label: 'Enquiries Inbox',
       value: store.enquiries.length,
       sub: `${newEnquiries} New awaiting review`,
       tab: 'enquiries',
-    },
-    {
-      label: 'Partner Directory',
-      value: store.partners.length,
-      sub: 'Referral, Authorized & Franchise',
-      tab: 'partners',
-    },
-    {
-      label: 'Franchise Packages',
-      value: store.franchisePackages.length,
-      sub: '₹5L · ₹10L · ₹25L configured',
-      tab: 'financials',
     },
   ];
 
@@ -73,12 +76,31 @@ export function AdminOverviewPanel({ onNavigateTab }) {
 
   return (
     <div className="space-y-8">
+      {/* Backend Connectivity Banner */}
+      <div
+        className={`rounded-sm border px-4 py-3 text-xs leading-relaxed ${
+          backendStatus === 'connected'
+            ? 'border-emerald-700/20 bg-emerald-50 text-emerald-950'
+            : 'border-amber-700/20 bg-amber-50 text-amber-950'
+        }`}
+      >
+        {backendStatus === 'connected' ? (
+          <>
+            <strong>Python FastAPI + SQLite Connected:</strong> Enquiries, CMS pages, programs, design settings, and uploaded media persist to the backend database.
+          </>
+        ) : (
+          <>
+            <strong>Backend Offline:</strong> Start the Python FastAPI server (`uvicorn app.main:app`) to enable database persistence and real media uploads.
+          </>
+        )}
+      </div>
+
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
         {kpis.map((k) => (
           <button
             key={k.label}
             type="button"
-            onClick={() => onNavigateTab(k.tab)}
+            onClick={() => go(k.tab)}
             className="rounded-sm border border-navy-950/12 bg-white p-6 text-left shadow-sm transition-all hover:border-champagne-500 hover:shadow-editorial"
           >
             <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-champagne-600">
@@ -92,6 +114,52 @@ export function AdminOverviewPanel({ onNavigateTab }) {
         ))}
       </div>
 
+      {/* Quick Management & Program Shortcuts */}
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <div className="rounded-sm border border-navy-950/12 bg-white p-6 lg:col-span-6">
+          <h3 className="font-display text-2xl font-semibold text-navy-950">
+            Quick Management Shortcuts
+          </h3>
+          <div className="mt-4 grid grid-cols-2 gap-3 text-xs sm:grid-cols-3">
+            {[
+              { label: 'Edit Pages & Sections', tab: 'pages' },
+              { label: 'Manage Media', tab: 'media' },
+              { label: 'Partner Programs', tab: 'programs' },
+              { label: 'Design & Previews', tab: 'design' },
+              { label: 'Website Settings', tab: 'site-settings' },
+              { label: 'Calculators & Packages', tab: 'financials' },
+            ].map((s) => (
+              <button
+                key={s.tab}
+                type="button"
+                onClick={() => go(s.tab)}
+                className="rounded-sm border border-navy-950/15 bg-ivory-50 px-3 py-3 text-left font-semibold text-navy-950 transition-colors hover:border-champagne-500 hover:bg-champagne-400/15"
+              >
+                {s.label} →
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Recently Updated Content Feed */}
+        <div className="rounded-sm border border-navy-950/12 bg-white p-6 lg:col-span-6">
+          <h3 className="font-display text-2xl font-semibold text-navy-950">
+            Recently Updated Content
+          </h3>
+          <div className="mt-4 divide-y divide-navy-950/10 text-xs">
+            {(store.activityLog || []).slice(0, 5).map((act) => (
+              <div key={act.id} className="flex items-start justify-between gap-3 py-2.5">
+                <div>
+                  <span className="font-semibold text-champagne-700">{act.area}: </span>
+                  <span className="text-navy-950">{act.action}</span>
+                </div>
+                <span className="shrink-0 font-mono text-[10px] text-navy-900/50">{act.timestamp}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         {/* Recent Enquiries */}
         <div className="rounded-sm border border-navy-950/12 bg-white p-6 lg:col-span-7">
@@ -101,7 +169,7 @@ export function AdminOverviewPanel({ onNavigateTab }) {
             </h3>
             <button
               type="button"
-              onClick={() => onNavigateTab('enquiries')}
+              onClick={() => go('enquiries')}
               className="text-xs font-semibold uppercase tracking-[0.12em] text-champagne-700 hover:text-navy-950"
             >
               Manage All →
@@ -832,18 +900,18 @@ export function SettingsAndStoriesPanel() {
   const [passNotice, setPassNotice] = useState('');
   const [importNotice, setImportNotice] = useState('');
 
-  const handlePasscodeUpdate = (e) => {
+  const handlePasscodeUpdate = async (e) => {
     e.preventDefault();
     if (newPasscode.trim().length < 6) {
       setPassNotice('Passcode must be at least 6 characters.');
       return;
     }
     try {
-      localStorage.setItem('lax360_admin_passcode_v1', newPasscode.trim());
+      await apiClient.updatePasscode(newPasscode.trim());
       setNewPasscode('');
-      setPassNotice('Admin passcode updated for this browser.');
-    } catch {
-      setPassNotice('Unable to save passcode.');
+      setPassNotice('Administrator passcode updated in the Python backend.');
+    } catch (err) {
+      setPassNotice(err.message || 'Unable to update passcode on backend.');
     }
   };
 
