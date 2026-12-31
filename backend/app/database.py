@@ -3,10 +3,12 @@ import hmac
 import json
 import os
 import secrets
+import socket
 import sqlite3
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -84,10 +86,23 @@ class _PgCursorAdapter:
         return self._cur.fetchall()
 
 
+def _connect_postgres():
+    kwargs = {"row_factory": dict_row, "connect_timeout": 10}
+    try:
+        parsed = urlparse(DATABASE_URL)
+        if parsed.hostname:
+            ipv4_info = socket.getaddrinfo(parsed.hostname, parsed.port or 5432, socket.AF_INET, socket.SOCK_STREAM)
+            if ipv4_info:
+                kwargs["hostaddr"] = ipv4_info[0][4][0]
+    except OSError:
+        pass
+    return psycopg.connect(DATABASE_URL, **kwargs)
+
+
 @contextmanager
 def get_conn():
     if USE_POSTGRES:
-        raw = psycopg.connect(DATABASE_URL, row_factory=dict_row)
+        raw = _connect_postgres()
         try:
             yield _PgConnAdapter(raw)
             raw.commit()
